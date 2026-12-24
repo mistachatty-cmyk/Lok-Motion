@@ -11,6 +11,16 @@ const items = owner ? [...registry.items, ...(owner.extra.libs || [])] : registr
 const tagOf = (i) => (i.host === 'vendored' ? 'cleared' : i.host === 'link' ? 'link' : 'hold');
 const TAGS = { all: 'Everything', cleared: 'Cleared', link: 'Link only', hold: 'On hold' };
 let tag = 'all';
+// Why a stored library has no running example here.
+const NOTES = {
+  'barba-core': 'Animates between whole pages, so it needs a multi-page site to show.',
+  vgpu: 'Needs a device with WebGPU. Example to come.', typegpu: 'Needs a device with WebGPU. Example to come.',
+  curtainsjs: 'Turns page pictures into WebGL planes. Example to come.',
+  'lottiefiles-dotlottie-web': 'Plays Lottie files and fetches its engine on first use. Needs our own animation file.',
+  'rive-app-canvas': 'Plays .riv files made in the Rive editor. Needs our own file.',
+  'mediapipe-tasks-vision': 'Camera tracking. Needs model files and camera permission.',
+  'workbox-window': 'Offline support for installed sites. Works behind the page, with nothing to see.',
+};
 const KINDS = { all: 'All', text: 'Text', motion: 'Motion', shaders: 'Backgrounds and shaders', '3d': '3D and depth', drawing: 'Drawing', data: 'Data', controls: 'Controls', particles: 'Particles and physics', sound: 'Sound', media: 'Media and share', tools: 'Colour and tools' };
 const $ = (s) => document.querySelector(s);
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -50,7 +60,7 @@ function paint() {
     card.querySelector('button').onclick = (e) => navigator.clipboard.writeText(code).then(() => { e.target.textContent = 'Copied'; setTimeout(() => (e.target.textContent = 'Copy import'), 1200); });
     grid.append(card);
     if (i.broken) stage.textContent = i.broken;
-    else if (!EXAMPLES[i.id]) stage.textContent = 'Stored here. Example still to make.';
+    else if (!EXAMPLES[i.id]) stage.textContent = NOTES[i.id] || 'Stored here. Example still to make.';
     else if (still) { stage.innerHTML = '<button type="button">Play example</button>'; stage.firstChild.onclick = () => { stage.replaceChildren(); start(stage, i); }; }
     else watch.observe(stage);
   }

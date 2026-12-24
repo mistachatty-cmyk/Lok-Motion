@@ -1,0 +1,25 @@
+.lf-field,.lf-state,.lf-prog,.lf-skel{width:100%}.lf-field{text-align:left}
+.lf-label{display:block;font-size:12px;color:#c9cede;margin-bottom:4px}
+.lf-input{width:100%;background:#141821;border:1px solid #2a3142;border-radius:10px;color:#E9EBF1;font:16px/1.4 inherit;padding:10px 12px;min-height:44px;resize:vertical}
+.lf-input:hover{border-color:#3a455e}.lf-input:focus-visible{outline:2px solid #5EEAD4;outline-offset:1px}.lf-input:disabled{opacity:.45}
+.lf-field[data-state=bad] .lf-input{border-color:#FF6B9D}.lf-field[data-state=bad] .lf-note{color:#FF9DBD}.lf-field[data-state=good] .lf-input{border-color:#5EEAD4}
+.lf-under{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#9aa2b8}.lf-under p{margin:3px 0}
+.lf-switch{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:44px;min-width:200px;border-radius:12px}
+.lf-switch i{width:38px;height:22px;border-radius:22px;background:#2a3142;position:relative;transition:background .15s}
+.lf-switch i::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .18s cubic-bezier(.3,1.6,.6,1)}
+.lf-switch[aria-checked=true] i{background:#159c89}.lf-switch[aria-checked=true] i::after{transform:translateX(16px)}
+.lf-seg{display:flex;background:#141821;border:1px solid #2a3142;border-radius:12px;padding:3px}
+.lf-seg button{border:0;background:none;border-radius:9px;min-height:38px}.lf-seg button[aria-checked=true]{background:#5EEAD4;color:#08110f}
+.lf-step{display:flex;align-items:center;gap:10px}.lf-step output{min-width:2.4ch;text-align:center;font:900 24px Archivo,system-ui,sans-serif;color:#fff}
+.lf-less,.lf-more{width:44px;height:44px;padding:0;position:relative}.lf-less::before,.lf-more::before,.lf-more::after{content:"";position:absolute;left:14px;right:14px;top:20px;height:2px;background:currentColor}.lf-more::after{transform:rotate(90deg)}
+.lf-less:disabled,.lf-more:disabled{opacity:.35;cursor:default}
+.lf-go{min-height:44px;min-width:150px;background:#5EEAD4;color:#08110f;border-color:#5EEAD4;font-weight:700}
+.lf-go[data-state=busy]{cursor:progress;background:linear-gradient(100deg,#2f8f83 40%,#5EEAD4 50%,#2f8f83 60%) 0 0/250% 100%;animation:lf-run 1s linear infinite}
+.lf-go[data-state=done]{background:#B6F35C;border-color:#B6F35C}.lf-go[data-state=failed]{background:#FF9DBD;border-color:#FF9DBD}
+.lf-skel{display:grid;gap:10px}.lf-skel>div{display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:center}
+.lf-skel b,.lf-skel span{display:block;border-radius:8px;background:linear-gradient(100deg,#1a2033 40%,#2b3453 50%,#1a2033 60%) 0 0/250% 100%;animation:lf-run 1.4s linear infinite}.lf-skel b{height:40px}.lf-skel span{height:14px}
+@keyframes lf-run{from{background-position:100% 0}to{background-position:-100% 0}}
+.lf-state{display:flex;flex-direction:column;align-items:center;gap:4px;color:#E9EBF1}.lf-state svg{width:72px}.lf-state p{margin:0 0 6px;font-size:12px}
+.lf-prog{font-size:12px;color:#c9cede;text-align:left}.lf-prog div{height:10px;border-radius:10px;background:#2a3142;overflow:hidden;margin-top:5px}.lf-prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#8B7CFF,#5EEAD4);transition:width .25s}
+.forms-page .stage{height:auto;min-height:230px;padding:14px}
+@media (prefers-reduced-motion:reduce){.lf-go[data-state=busy],.lf-skel b,.lf-skel span{animation:none}.lf-switch i::after,.lf-prog i{transition:none}}

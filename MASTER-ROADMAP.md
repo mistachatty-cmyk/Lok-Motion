@@ -9,7 +9,7 @@
 
 | # | Fix | File | Status |
 |---|---|---|---|
-| 0.1 | Card "Open →" interaction reliability | `index.html` | Done — CTA styled as button, pointer-events improved |
+| 0.1 | Card "Open ->" interaction reliability | `index.html` | Done — CTA styled as button, pointer-events improved |
 | 0.2 | Dot animation too intense | `index.html` | Done — 4s pulse, softer shadow, wrapper div |
 | 0.3 | Show reel engine check | `index.html` | Done — checks engines loaded before starting |
 | 0.4 | Interaction effects broken (hover demos) | `index.html` | Done — stage pointer-events, CTA z-index |
@@ -33,9 +33,9 @@
 
 ### 1.3 The Archive (secret feature)
 - Konami-code style key listener for `iloveyoumerci` typed anywhere
-- Full-screen "LOCKED" overlay with red aura → transitions to calm green/blue
+- Full-screen "LOCKED" overlay with red aura -> transitions to calm green/blue
 - 5 hidden archive components (Spectral Analyzer, Morph Grid, Cursor Realm, Thread Veil, Vision Pulse)
-- Nav item "📦 The Archive" appears under Archives section after unlock
+- Nav item "[packaged] The Archive" appears under Archives section after unlock
 - Chip "The Archive" appears in chip bar after unlock
 - Unlock persists for session only (no localStorage)
 
@@ -63,13 +63,13 @@
 ## Phase 3: Font System & Settings
 
 ### 3.1 Font Selector
-- Global font bar under searchbar — compact badge → searchable font picker overlay
+- Global font bar under searchbar — compact badge -> searchable font picker overlay
 - Per-component font override in detail view
 - 50-100 curated free fonts from Google Fonts, Font Squirrel, Open Font Library
 - Each entry: name, designer, license, source URL, variants
 
 ### 3.2 Settings Panel
-- Gear icon in nav → settings drawer
+- Gear icon in nav -> settings drawer
 - Toggles: Ad box, Showreel, Brand rotator, Lock mechanism (default on), Reduced motion, Experimental features
 
 ### 3.3 Lock Mechanism
@@ -184,5 +184,5 @@
 | Jul 2026 | Hero showcase (top-right particle animation canvas) + settings panel | Agent |
 | Jul 2026 | Showreel auto-retry + adaptive timing (4.2s for three/matter) | Agent |
 | Jul 2026 | Full editor: tabs (Editor/JSON/Install), metadata editing, line numbers, format | Agent |
-| Jul 2026 | Component creator: rail button → form modal → test run → save to USER_COMP | Agent |
+| Jul 2026 | Component creator: rail button -> form modal -> test run -> save to USER_COMP | Agent |
 | Jul 2026 | Bugfix: half-word rendering — refreshText now passes correct eng to engine-based components | Agent |

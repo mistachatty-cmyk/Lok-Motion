@@ -301,7 +301,7 @@
    "file": "vendor/postprocessing/index.js",
    "home": "https://github.com/pmndrs/postprocessing",
    "needs": "",
-   "author": "Raoul van Rüschen",
+   "author": "Raoul van R\u00fcschen",
    "source": "https://github.com/pmndrs/postprocessing",
    "basis": "licence file"
   },
@@ -381,7 +381,7 @@
    "file": "vendor/vanilla-tilt/index.js",
    "home": "https://github.com/micku7zu/vanilla-tilt.js#readme",
    "needs": "",
-   "author": "Sergiu Șandor",
+   "author": "Sergiu \u0218andor",
    "source": "https://github.com/micku7zu/vanilla-tilt.js",
    "basis": "licence file"
   },
@@ -429,7 +429,7 @@
    "file": "vendor/paper/index.js",
    "home": "http://paperjs.org",
    "needs": "",
-   "author": "Jürg Lehni",
+   "author": "J\u00fcrg Lehni",
    "source": "https://github.com/paperjs/paper.js",
    "basis": "licence file"
   },
@@ -621,7 +621,7 @@
    "file": "vendor/nouislider/index.js",
    "home": "https://github.com/leongersen/noUiSlider",
    "needs": "",
-   "author": "Léon Gersen",
+   "author": "L\u00e9on Gersen",
    "source": "https://github.com/leongersen/noUiSlider",
    "basis": "licence file"
   },
@@ -908,17 +908,6 @@
    "why": "Free to use, but not an open licence: loaded from its CDN, not copied here"
   },
   {
-   "id": "react-bits",
-   "name": "React Bits",
-   "kind": "text",
-   "use": "React text, background and cursor effects",
-   "license": "MIT with Commons Clause",
-   "host": "hold",
-   "home": "https://github.com/DavidHDev/react-bits",
-   "why": "Commons Clause bars selling the components, and they are React source",
-   "clears": "Commons Clause: use inside our own products only, never sell or republish the components."
-  },
-  {
    "id": "magic-ui",
    "name": "Magic UI",
    "kind": "motion",
@@ -927,17 +916,6 @@
    "host": "link",
    "home": "https://magicui.design",
    "why": "React source, not yet pulled"
-  },
-  {
-   "id": "aceternity-ui",
-   "name": "Aceternity UI",
-   "kind": "motion",
-   "use": "React hero effects",
-   "license": "Free parts only; Pro is paid",
-   "host": "hold",
-   "home": "https://ui.aceternity.com",
-   "why": "Terms do not allow republishing",
-   "clears": "Written permission from the maker."
   },
   {
    "id": "motion-primitives",
@@ -978,17 +956,6 @@
    "host": "link",
    "home": "https://www.kibo-ui.com",
    "why": "React source, not yet pulled"
-  },
-  {
-   "id": "21stdev",
-   "name": "21st.dev",
-   "kind": "controls",
-   "use": "Community component directory",
-   "license": "Differs per component",
-   "host": "hold",
-   "home": "https://21st.dev",
-   "why": "Check each component before copying",
-   "clears": "Check each component's own licence."
   },
   {
    "id": "react-three-fiber-and-drei",
@@ -1039,61 +1006,6 @@
    "host": "link",
    "home": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation",
    "why": "GitHub only, not yet pulled"
-  },
-  {
-   "id": "lygia",
-   "name": "LYGIA",
-   "kind": "shaders",
-   "use": "Shader function reference",
-   "license": "Prosperity / Patron",
-   "host": "hold",
-   "home": "https://github.com/patriciogonzalezvivo/lygia",
-   "why": "Prosperity / Patron licence: commercial use needs a paid licence.",
-   "clears": "Buy the patron licence, or use only parts with their own permissive note."
-  },
-  {
-   "id": "tldraw",
-   "name": "tldraw",
-   "kind": "drawing",
-   "use": "Infinite canvas",
-   "license": "Own licence",
-   "host": "hold",
-   "home": "https://github.com/tldraw/tldraw",
-   "why": "Licence needs a key in production",
-   "clears": "Get a licence key and agree their terms."
-  },
-  {
-   "id": "p5js",
-   "name": "p5.js",
-   "kind": "drawing",
-   "use": "Creative coding",
-   "license": "LGPL-2.1",
-   "host": "hold",
-   "home": "https://p5js.org",
-   "why": "Copyleft: use from CDN",
-   "clears": "LGPL: decide whether loading it unchanged from a CDN is enough for us."
-  },
-  {
-   "id": "scrollreveal",
-   "name": "ScrollReveal",
-   "kind": "motion",
-   "use": "Reveal on scroll",
-   "license": "GPL-3.0",
-   "host": "hold",
-   "home": "https://github.com/jlmakes/scrollreveal",
-   "why": "Copyleft, or buy a licence",
-   "clears": "GPL: buy their commercial licence."
-  },
-  {
-   "id": "typedjs",
-   "name": "Typed.js",
-   "kind": "text",
-   "use": "Typing effect",
-   "license": "GPL-3.0",
-   "host": "hold",
-   "home": "https://github.com/mattboldt/typed.js",
-   "why": "Copyleft",
-   "clears": "GPL-3.0 as recorded: recheck the current licence file."
   },
   {
    "id": "tsparticles-slim",
@@ -1829,7 +1741,7 @@
    "file": "vendor/muuri/index.js",
    "home": "https://muuri.dev/",
    "needs": "",
-   "author": "Niklas Rämö",
+   "author": "Niklas R\u00e4m\u00f6",
    "source": "https://github.com/haltu/muuri",
    "basis": "licence file"
   },
@@ -2096,36 +2008,6 @@
    "basis": "licence file"
   },
   {
-   "id": "pathfinding",
-   "name": "pathfinding",
-   "kind": "tools",
-   "use": "Path finding on grids",
-   "version": "0.4.18",
-   "host": "hold",
-   "home": "https://github.com/qiao/PathFinding.js",
-   "needs": "",
-   "author": "Xueqiao Xu",
-   "source": "https://github.com/qiao/PathFinding.js",
-   "license": "MIT",
-   "why": "It bundles the \"heap\" package, which declares a PSF licence only in an old-style field and ships no licence file with it.",
-   "clears": "Confirm heap's PSF note in its source repository and copy its text, or swap in a path finder without it."
-  },
-  {
-   "id": "easystarjs",
-   "name": "easystarjs",
-   "kind": "tools",
-   "use": "Path finding in the background",
-   "license": "MIT",
-   "version": "0.4.4",
-   "host": "hold",
-   "home": "http://www.easystarjs.com",
-   "needs": "",
-   "author": "Bryce Neal",
-   "source": "https://github.com/prettymuchbryce/easystarjs",
-   "why": "It bundles the \"heap\" package, which declares a PSF licence only in an old-style field and ships no licence file with it.",
-   "clears": "Confirm heap's PSF note in its source repository and copy its text, or swap in a path finder without it."
-  },
-  {
    "id": "rbush",
    "name": "rbush",
    "kind": "tools",
@@ -2284,83 +2166,6 @@
    "author": "mrdoob",
    "source": "https://github.com/mrdoob/stats.js",
    "basis": "licence file"
-  },
-  {
-   "id": "hydra-synth",
-   "name": "hydra-synth",
-   "kind": "tools",
-   "use": "On hold",
-   "license": "AGPL",
-   "host": "hold",
-   "home": "https://github.com/hydra-synth/hydra-synth",
-   "why": "AGPL would require publishing the source of apps that use it.",
-   "clears": "Do not use unless that app is open source."
-  },
-  {
-   "id": "shepherdjs",
-   "name": "shepherd.js",
-   "kind": "tools",
-   "use": "On hold",
-   "license": "AGPL-3.0",
-   "host": "hold",
-   "home": "https://shepherdjs.dev",
-   "why": "AGPL, or a paid commercial licence.",
-   "clears": "Buy a licence. driver.js covers the same job."
-  },
-  {
-   "id": "introjs",
-   "name": "intro.js",
-   "kind": "tools",
-   "use": "On hold",
-   "license": "AGPL-3.0",
-   "host": "hold",
-   "home": "https://introjs.com",
-   "why": "AGPL, or a paid commercial licence.",
-   "clears": "Buy a licence. driver.js covers the same job."
-  },
-  {
-   "id": "peaksjs",
-   "name": "peaks.js",
-   "kind": "tools",
-   "use": "On hold",
-   "license": "LGPL-3.0",
-   "host": "hold",
-   "home": "https://github.com/bbc/peaks.js",
-   "why": "Copyleft.",
-   "clears": "Decide our LGPL rule. wavesurfer.js covers the same job."
-  },
-  {
-   "id": "apexcharts",
-   "name": "apexcharts",
-   "kind": "tools",
-   "use": "On hold",
-   "license": "Own licence",
-   "host": "hold",
-   "home": "https://apexcharts.com",
-   "why": "Its licence is a custom file that depends on company size.",
-   "clears": "Read it and record that we qualify."
-  },
-  {
-   "id": "elkjs",
-   "name": "elkjs",
-   "kind": "tools",
-   "use": "On hold",
-   "license": "EPL-2.0 OR GPL-3.0-or-later",
-   "host": "hold",
-   "home": "https://github.com/kieler/elkjs",
-   "why": "Neither choice is permissive.",
-   "clears": "Decide whether EPL is acceptable."
-  },
-  {
-   "id": "pmndrs-uikit",
-   "name": "@pmndrs/uikit",
-   "kind": "tools",
-   "use": "On hold",
-   "license": "See licence file",
-   "host": "hold",
-   "home": "https://github.com/pmndrs/uikit",
-   "why": "Licence not checked yet.",
-   "clears": "Read its licence file."
   },
   {
    "id": "tippy.js",

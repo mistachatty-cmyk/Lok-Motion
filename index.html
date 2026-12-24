@@ -27,7 +27,7 @@
 :root{
   --bg:#0A0B0E;--bg1:#0F1116;--bg2:#141821;--bg3:#191E28;
   --line:#1E222C;--line2:#2A3040;
-  --ink:#E9EBF1;--ink2:#8A90A3;--ink3:#565C6E;
+  --ink:#E9EBF1;--ink2:#8A90A3;--ink3:#848A9D;
   --acc:#5EEAD4;--accd:#2A6B62;--acc-ink:#04120F;
   --css:#5EEAD4;--anime:#FF6B9D;--gsap:#8BE84A;--motion:#8B7CFF;
   --gl:#FFB454;--three:#54C7FF;--matter:#FF7A45;
@@ -179,7 +179,7 @@ button,input{font-family:inherit}
 .gh:first-child{margin-top:0}
 .gh h3{font:400 11.5px/1 var(--mono);letter-spacing:.17em;text-transform:uppercase;
   color:var(--ink3);white-space:nowrap}
-.gh .ct{font:400 11px/1 var(--mono);color:var(--accd)}
+.gh .ct{font:400 11px/1 var(--mono);color:var(--acc)}
 .gh .ln{flex:1;height:1px;background:var(--line)}
 .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
 .card{background:var(--bg1);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
@@ -213,7 +213,7 @@ button,input{font-family:inherit}
 .etag.matter{border-color:#7A3A20;color:var(--matter)}
 .tx{font:400 8.5px/1 var(--mono);color:var(--ink3);border:1px solid var(--line);
   border-radius:2px;padding:3px 5px}
-.tx.yes{color:var(--accd);border-color:var(--accd)}
+.tx.yes{color:var(--acc);border-color:var(--accd)}
 .tx.img{color:var(--three);border-color:#1E5A78}
 .cred{width:100%;font:400 9.5px/1 var(--mono);color:var(--ink3);padding-top:2px}
 .cred a{color:var(--ink3);text-decoration:none;border-bottom:1px dotted var(--line2)}
@@ -510,23 +510,45 @@ textarea:focus{border-color:var(--accd)}
   font:400 9.5px/1 var(--mono);color:rgba(94,234,212,.8);padding:2px 0}
 .lokblock-in input::placeholder{color:rgba(94,234,212,.15)}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* finger-sized targets */
+@media (pointer:coarse),(max-width:700px){.card .star,button.star{min-width:40px;min-height:40px}a.pill,.pills a{min-height:34px;display:inline-flex;align-items:center}.pkg button,.navb,.chip,.ib{min-height:38px}}
+.g{pointer-events:none;display:inline-block;width:1em;height:1em;vertical-align:-.12em;background:currentColor;-webkit-mask:var(--g) center/contain no-repeat;mask:var(--g) center/contain no-repeat}
+.g-star{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M12%202l3%206.6%207%20.8-5.200%204.8%201.500%207.1L12%2017.700%205.700%2021.300l1.500-7.100L2%209.400l7-.8z%27/%3E%3C/svg%3E")}
+.g-staro{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M12%202l3%206.6%207%20.8-5.200%204.8%201.500%207.1L12%2017.700%205.700%2021.300l1.500-7.100L2%209.400l7-.8zM12%207l-1.600%203.500-3.700.4%202.800%202.500-.8%203.800L12%2015.300l3.300%201.900-.8-3.800%202.800-2.500-3.700-.4z%27/%3E%3C/svg%3E")}
+.g-x{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M5.600%203L12%209.400%2018.400%203%2021%205.600%2014.600%2012%2021%2018.400%2018.400%2021%2012%2014.600%205.600%2021%203%2018.400%209.400%2012%203%205.600z%27/%3E%3C/svg%3E")}
+.g-menu{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M3%205h18v3H3zM3%2010.500h13v3H3zM3%2016h18v3H3z%27/%3E%3C/svg%3E")}
+.g-image{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M3%204h18v16H3zM5%206v10l4-4%203%203%203-4%204%205V6zM8%207.500a1.700%201.700%200%20110%203.400%201.700%201.700%200%20010-3.400z%27/%3E%3C/svg%3E")}
+.g-tune{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M3%206h10v2H3zM17%206h4v2h-4zM14%204h2v6h-2zM3%2016h4v2H3zM11%2016h10v2H11zM8%2014h2v6H8z%27/%3E%3C/svg%3E")}
+.g-play{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M7%204l13%208-13%208%203-8z%27/%3E%3C/svg%3E")}
+.g-box{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M12%202l9%205v10l-9%205-9-5V7zm0%202.300L6%207.600l6%203.300%206-3.300zM5%209.300v6.500l6%203.300v-6.500zm14%200l-6%203.300v6.500l6-3.300z%27/%3E%3C/svg%3E")}
+.g-gem{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M12%202l10%2010-10%2010L2%2012z%27/%3E%3C/svg%3E")}
+.g-out{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M7%205h12v12h-3V10.100L7.100%2019%205%2016.900%2013.900%208H7z%27/%3E%3C/svg%3E")}
+.g-down{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M10%203h4v10l4-4%203%203-9%209-9-9%203-3%204%204z%27/%3E%3C/svg%3E")}
+.g-next{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M5%204l10%208-10%208%202.500-8zM17%204h3v16h-3z%27/%3E%3C/svg%3E")}
+.g-back{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M11%204l-8%208%208%208%202.500-2.500L10%2014h11v-4H10l3.500-3.500z%27/%3E%3C/svg%3E")}
+.g-plus{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M10%203h4v7h7v4h-7v7h-4v-7H3v-4h7z%27/%3E%3C/svg%3E")}
+.g-bolt{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M13%202L4%2014h6l-1%208%2010-13h-6z%27/%3E%3C/svg%3E")}
+.g-spark{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M12%202l2.500%207.500L22%2012l-7.500%202.500L12%2022l-2.500-7.500L2%2012l7.500-2.500z%27/%3E%3C/svg%3E")}
+.g-warn{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M12%203l10%2018H2zm-1.300%207l.4%205h1.800l.4-5zM11%2016.500v2h2v-2z%27/%3E%3C/svg%3E")}
+.g-min{--g:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M4%2011h16v3H4z%27/%3E%3C/svg%3E")}
+@media(max-width:700px){.showcase{position:relative;top:0;right:0;width:auto;margin:14px 20px 0}}
 </style>
 </head>
 <body>
 
 <div class="railscrim" id="railScrim"></div>
 <div class="app">
-  <aside class="rail" id="rail">
+  <aside class="rail" id="rail" aria-label="Sections">
     <div class="brand">
-      <h1><span class="dwrap"><span class="dot"></span></span>Lok Motion<button class="railx" id="railX">✕</button></h1>
+      <h1><span class="dwrap"><span class="dot"></span></span>Lok Motion<button class="railx" id="railX" aria-label="Close menu"><i class="g g-x" aria-hidden="true"></i></button></h1>
       <p>Lok Services · v2.0</p>
     </div>
     <div class="railscroll" id="nav"></div>
     <div class="status" id="status"></div>
-    <a class="ghlink" id="ghRail" href="#" target="_blank" rel="noopener">◆ &nbsp;GitHub repo ↗</a>
-    <div class="lokblock-pill" id="lbPill" title="Ctrl+Shift+K"><span class="bolt">⚡</span>LokBlock<span class="lbKey">⌨K</span></div>
+    <a class="ghlink" id="ghRail" href="#" target="_blank" rel="noopener"><i class="g g-gem" aria-hidden="true"></i> &nbsp;GitHub repo <i class="g g-out" aria-hidden="true"></i></a>
+    <div class="lokblock-pill" id="lbPill" title="Ctrl+Shift+K"><span class="bolt"><i class="g g-bolt" aria-hidden="true"></i></span>LokBlock<span class="lbKey">Ctrl K</span></div>
     <div class="lokblock" id="lbPanel">
-      <div class="lokblock-head"><span class="bolt">⚡</span> LokBlock v1<div class="lbClose" id="lbClose">✕</div></div>
+      <div class="lokblock-head"><span class="bolt"><i class="g g-bolt" aria-hidden="true"></i></span> LokBlock v1<div class="lbClose" id="lbClose" aria-label="Close"><i class="g g-x" aria-hidden="true"></i></div></div>
       <div class="lokblock-out" id="lbOut"></div>
       <div class="lokblock-in"><span class="lbPrompt">$ </span><input id="lbInput" spellcheck="false" placeholder="type help"></div>
     </div>
@@ -535,12 +557,12 @@ textarea:focus{border-color:var(--accd)}
   <main class="main" id="main">
     <div class="bar">
       <div class="brow">
-        <button class="burger" id="burger">☰</button>
-        <input id="word" spellcheck="false" autocomplete="off" maxlength="26">
-        <button class="ic" id="upBtn" title="Upload an image to test with">▣</button>
-        <button class="ic" id="clearImg" title="Reset to default image" hidden style="font-size:10px">✕</button>
-        <button class="ic" id="favBtn" title="Show favorites">★<span class="badge" id="favN" hidden>0</span></button>
-        <button class="ic" id="setBtn" title="Showcase settings">⚙</button>
+        <button class="burger" id="burger" aria-label="Menu"><i class="g g-menu" aria-hidden="true"></i></button>
+        <input id="word" aria-label="Your words" spellcheck="false" autocomplete="off" maxlength="26">
+        <button class="ic" id="upBtn" aria-label="Upload an image" title="Upload an image to test with"><i class="g g-image" aria-hidden="true"></i></button>
+        <button class="ic" id="clearImg" aria-label="Reset image" title="Reset to default image" hidden style="font-size:10px"><i class="g g-x" aria-hidden="true"></i></button>
+        <button class="ic" id="favBtn" aria-label="Show favorites" title="Show favorites"><i class="g g-star" aria-hidden="true"></i><span class="badge" id="favN" hidden>0</span></button>
+        <button class="ic" id="setBtn" aria-label="Showcase settings" title="Showcase settings"><i class="g g-tune" aria-hidden="true"></i></button>
         <button class="btn" id="replay">Replay</button>
       </div>
       <div class="chips" id="chips"></div>
@@ -550,7 +572,7 @@ textarea:focus{border-color:var(--accd)}
     <section class="hero">
       <div class="showcase" id="showcase">
         <canvas id="shCv"></canvas>
-        <div class="shHint"><span>✦ showcase</span></div>
+        <div class="shHint"><span><i class="g g-spark" aria-hidden="true"></i> showcase</span></div>
       </div>
       <div class="hin">
         <h2>See it running <em>before you install it.</em></h2>
@@ -559,8 +581,8 @@ textarea:focus{border-color:var(--accd)}
           Three.js and Matter.js side by side. Edit any of them in place, upload your own image,
           star what you like, copy it out.</p>
 
-        <button class="reellink" id="reelLink">▶ Play showreel — 12 effects, one after another</button>
-        <button class="archbtn" id="archBtn">📦 Unlock The Archive</button>
+        <button class="reellink" id="reelLink"><i class="g g-play" aria-hidden="true"></i> Play showreel — 12 effects, one after another</button>
+        <button class="archbtn" id="archBtn"><i class="g g-box" aria-hidden="true"></i> Unlock The Archive</button>
 
         <div class="stats">
           <div class="stat"><b id="s1">0</b><span>Live demos</span></div>
@@ -595,15 +617,15 @@ textarea:focus{border-color:var(--accd)}
           <code>&lt;span data-lok-rotate='["LOK","TRYL"]'
       data-effect="glitch"&gt;&lt;/span&gt;</code>
           <div class="row" style="margin-top:14px">
-            <a class="ib pri" href="./lok-rotator.js" download>Download ↓</a>
-            <a class="ib" id="rotSrc" href="#" target="_blank" rel="noopener">Source ↗</a>
+            <a class="ib pri" href="./lok-rotator.js" download>Download <i class="g g-down" aria-hidden="true"></i></a>
+            <a class="ib" id="rotSrc" href="#" target="_blank" rel="noopener">Source <i class="g g-out" aria-hidden="true"></i></a>
           </div>
         </div>
       </div>
 
       <div class="foot">
         <div class="footrow">
-          <a id="ghFoot" href="#" target="_blank" rel="noopener">◆ GitHub ↗</a>
+          <a id="ghFoot" href="#" target="_blank" rel="noopener"><i class="g g-gem" aria-hidden="true"></i> GitHub <i class="g g-out" aria-hidden="true"></i></a>
           <a href="https://motion.dev" target="_blank" rel="noopener">Motion</a>
           <a href="https://animejs.com" target="_blank" rel="noopener">Anime.js</a>
           <a href="https://gsap.com" target="_blank" rel="noopener">GSAP</a>
@@ -622,11 +644,11 @@ textarea:focus{border-color:var(--accd)}
 </div>
 
 <div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer">
+<aside class="drawer" id="drawer" aria-label="Demo editor">
   <div class="dh">
-    <h3 id="dn"></h3><span id="de"></span>
-    <button class="x first" id="dfav" title="Favorite">☆</button>
-    <button class="x" id="dx">✕</button>
+    <h3 id="dn">Demo</h3><span id="de"></span>
+    <button class="x first" id="dfav" aria-label="Favorite" title="Favorite"><i class="g g-staro" aria-hidden="true"></i></button>
+    <button class="x" id="dx" aria-label="Close"><i class="g g-x" aria-hidden="true"></i></button>
   </div>
   <div class="reelbadge" id="reelBadge" hidden></div>
   <div class="dtab">
@@ -640,7 +662,7 @@ textarea:focus{border-color:var(--accd)}
 
       <div class="sec">
         <div class="lbl">Name <span id="ndirty"></span></div>
-        <input class="dinp" id="dname" spellcheck="false" maxlength="48">
+        <input class="dinp" id="dname" aria-label="Demo name" spellcheck="false" maxlength="48">
       </div>
       <div class="sec">
         <div class="lbl">Tags <button class="dtag-add" id="dtagAdd">+ Add</button></div>
@@ -666,10 +688,10 @@ textarea:focus{border-color:var(--accd)}
           <span class="sp">
             <button id="jfmt" title="Format">≣</button>
             <button id="jrst">Reset</button>
-            <button id="jrun">Run ▸</button>
+            <button id="jrun">Run <i class="g g-next" aria-hidden="true"></i></button>
           </span>
         </div>
-        <div class="code-wrap"><div class="code-ln" id="jln"></div><textarea id="djs" rows="18" spellcheck="false" wrap="off"></textarea></div>
+        <div class="code-wrap"><div class="code-ln" id="jln"></div><textarea id="djs" aria-label="JavaScript" rows="18" spellcheck="false" wrap="off"></textarea></div>
         <p class="note">Scope: <code>root</code>, <code>text</code>, <code>eng</code>, <code>img</code>,
           <code>onStop</code>, <code>esc</code>, <code>chars</code>, <code>DPR</code>.</p>
       </div>
@@ -680,7 +702,7 @@ textarea:focus{border-color:var(--accd)}
             <button id="crst">Reset</button>
           </span>
         </div>
-        <div class="code-wrap"><div class="code-ln" id="cln"></div><textarea id="dcss" rows="15" spellcheck="false" wrap="off"></textarea></div>
+        <div class="code-wrap"><div class="code-ln" id="cln"></div><textarea id="dcss" aria-label="CSS" rows="15" spellcheck="false" wrap="off"></textarea></div>
         <p class="note">Live — updates as you type.</p>
       </div>
     </div>
@@ -709,10 +731,10 @@ textarea:focus{border-color:var(--accd)}
   </div>
 </aside>
 
-<aside class="stng" id="stngPanel">
+<aside class="stng" id="stngPanel" aria-label="Settings">
   <div class="stng-h">
-    <h3>⚙ Showcase</h3>
-    <button id="stngX">✕</button>
+    <h3><i class="g g-tune" aria-hidden="true"></i> Showcase</h3>
+    <button id="stngX" aria-label="Close settings"><i class="g g-x" aria-hidden="true"></i></button>
   </div>
   <div class="stng-b">
     <div class="stng-g">
@@ -721,7 +743,7 @@ textarea:focus{border-color:var(--accd)}
     </div>
     <div class="stng-g">
       <div class="stng-lbl">Transition speed <span class="val" id="shSpeedVal">3.2s</span></div>
-      <input type="range" id="shSpeed" min="1.6" max="8" step=".4" value="3.2">
+      <input type="range" id="shSpeed" aria-label="Speed" min="1.6" max="8" step=".4" value="3.2">
     </div>
     <div class="stng-g">
       <div class="stng-lbl">Color palette</div>
@@ -779,14 +801,14 @@ textarea:focus{border-color:var(--accd)}
 <!-- ═══ CREATOR PANEL — slide-in from right ═══ -->
 <aside class="cPanel" id="cPanel">
   <div class="cPanel-h">
-    <h3>✚ New Component</h3>
-    <div class="cPanel-acts"><button class="cPanel-min" id="cMin" title="Minimize to tray">—</button><button class="x" id="cPanelX">✕</button></div>
+    <h3><i class="g g-plus" aria-hidden="true"></i> New Component</h3>
+    <div class="cPanel-acts"><button class="cPanel-min" id="cMin" title="Minimize to tray" aria-label="Minimize to tray"><i class="g g-min" aria-hidden="true"></i></button><button class="x" id="cPanelX" aria-label="Close"><i class="g g-x" aria-hidden="true"></i></button></div>
   </div>
   <div class="cPanel-b">
     <div class="stng-g"><div class="stng-lbl">Name</div>
       <input class="dinp" id="cname" spellcheck="false" placeholder="My Component" maxlength="48"></div>
     <div class="stng-g"><div class="stng-lbl">ID (auto)</div>
-      <input class="dinp" id="cid" spellcheck="false" readonly style="color:var(--ink3)"></div>
+      <input class="dinp" id="cid" aria-label="Demo id" spellcheck="false" readonly style="color:var(--ink3)"></div>
     <div class="stng-g"><div class="stng-lbl">Category</div>
       <div class="stng-row" id="cCatRow"></div></div>
     <div class="stng-g"><div class="stng-lbl">Engine</div>
@@ -813,7 +835,7 @@ textarea:focus{border-color:var(--accd)}
 </aside>
 
 <!-- ═══ RIGHT EDGE TRAY — up to 4 saved components ═══ -->
-<div class="sTray" id="sTray">
+<div class="sTray" id="sTray" role="region" aria-label="Stage tray">
   <div class="sTray-h">Saved</div>
   <div class="sTray-slots" id="sTraySlots"></div>
 </div>
@@ -821,15 +843,15 @@ textarea:focus{border-color:var(--accd)}
 <!-- ═══ FULL-SCREEN VISUALIZER ═══ -->
 <div class="fScreen" id="fScreen">
   <div class="fScreen-h">
-    <h3 id="fName"></h3>
+    <h3 id="fName">Demo</h3>
     <span id="fBadge"></span>
     <div class="fScreen-acts">
-      <button class="reellink" id="fStudio" style="margin:0;padding:5px 13px;font-size:10px">Studio ▸</button>
-      <button class="x" id="fScreenX">✕</button>
+      <button class="reellink" id="fStudio" style="margin:0;padding:5px 13px;font-size:10px">Studio <i class="g g-next" aria-hidden="true"></i></button>
+      <button class="x" id="fScreenX" aria-label="Close"><i class="g g-x" aria-hidden="true"></i></button>
     </div>
   </div>
   <div class="fScreen-s" id="fStage"></div>
-  <div class="fScreen-hint">← swipe right to go back</div>
+  <div class="fScreen-hint"><i class="g g-back" aria-hidden="true"></i> swipe right to go back</div>
 </div>
 
 <div class="archover" id="archOver">
@@ -890,8 +912,8 @@ function toggleFav(id){
   FAV.has(id)?FAV.delete(id):FAV.add(id);
   saveFav();paintFavCount();
   document.querySelectorAll('.star[data-id="'+id+'"]').forEach(b=>{
-    b.classList.toggle('on',FAV.has(id));b.textContent=FAV.has(id)?'★':'☆';});
-  if(CUR&&CUR.id===id)$('#dfav').textContent=FAV.has(id)?'★':'☆';
+    b.classList.toggle('on',FAV.has(id));b.innerHTML=FAV.has(id)?'<i class="g g-star" aria-hidden="true"></i>':'<i class="g g-staro" aria-hidden="true"></i>';});
+  if(CUR&&CUR.id===id)$('#dfav').innerHTML=FAV.has(id)?'<i class="g g-star" aria-hidden="true"></i>':'<i class="g g-staro" aria-hidden="true"></i>';
   if(FAVONLY)buildGrid();
 }
 function paintFavCount(){
@@ -951,12 +973,12 @@ function scopeCSS(css,uid){
    the viewport; leaving tears it down completely, so rAF
    loops and engine tweens never accumulate.                */
 function unmountStage(host){
-  if(host._mounting)return;
+  if(!host||host._mounting)return;
   if(host._stops)host._stops.forEach(f=>{try{f();}catch(e){}});
   host._stops=null;host._mounted=false;host.innerHTML='';
 }
 function mountStage(host,c){
-  if(host._mounting)return;
+  if(!host||host._mounting)return;
   host._mounting=true;
   unmountStage(host);
   const uid='lm'+(uidN++);
@@ -965,7 +987,7 @@ function mountStage(host,c){
   if(LOADED[c.eng]!==true){
     host.classList.add('err');
     host.innerHTML=LOADED[c.eng]==='err'
-      ? '⚠ '+CRED[c.eng].n+' failed to load<br><span style="color:#565C6E">check network / CDN access</span>'
+      ? '<i class="g g-warn" aria-hidden="true"></i> '+CRED[c.eng].n+' failed to load<br><span style="color:#565C6E">check network / CDN access</span>'
       : 'connecting to '+CRED[c.eng].n+'…';
     if(host._isCard)addStar(host,c);
     host._mounting=false;
@@ -985,7 +1007,7 @@ function mountStage(host,c){
        f=>{if(typeof f==='function')stops.push(f);},DPR);
   }catch(e){
     host.classList.add('err');
-    host.innerHTML='⚠ '+esc(e.message);
+    host.innerHTML='<i class="g g-warn" aria-hidden="true"></i> '+esc(e.message);
   }
   host._stops=stops;host._mounted=true;host._mounting=false;
   if(host._isCard)addStar(host,c);
@@ -994,7 +1016,7 @@ function addStar(host,c){
   const b=document.createElement('button');
   b.className='star'+(FAV.has(c.id)?' on':'');
   b.dataset.id=c.id;b.title='Favorite';
-  b.textContent=FAV.has(c.id)?'★':'☆';
+  b.innerHTML=FAV.has(c.id)?'<i class="g g-star" aria-hidden="true"></i>':'<i class="g g-staro" aria-hidden="true"></i>';
   b.onclick=ev=>{ev.stopPropagation();toggleFav(c.id);};
   host.appendChild(b);
 }
@@ -1041,7 +1063,7 @@ function paintStatus(){
   const nOrigin=LIB.filter(x=>x.eng==='css'||x.eng==='gl').length;
   $('#status').innerHTML=
     '<div style="margin-bottom:6px;padding-bottom:6px;border-bottom:1px solid var(--line);font:400 9px/1.5 var(--mono);color:var(--ink3)">'+
-    '◆ Lok Origin — <b style="color:var(--acc)">'+nOrigin+'</b> self-contained components</div>'+
+    '<i class="g g-gem" aria-hidden="true"></i> <span>Lok Origin: <b style="color:var(--acc)">'+nOrigin+'</b> self-contained components</span></div>'+
     ENGS.map(([k,l])=>{
     const s=LOADED[k]===true?'ok':LOADED[k]==='err'?'err':'';
     return '<div><span class="led '+s+'"></span>'+l+'</div>';
@@ -1236,7 +1258,7 @@ function reelBadge(){
   if(!reelMode){b.hidden=true;return;}
   b.hidden=false;
   b.innerHTML='<span>Showreel · '+(reelI+1)+' / '+REEL.length+'</span>'+
-    '<button id="reelSkip">Next ▸</button><button id="reelExit">Exit ✕</button>';
+    '<button id="reelSkip">Next <i class="g g-next" aria-hidden="true"></i></button><button id="reelExit">Exit <i class="g g-x" aria-hidden="true"></i></button>';
   $('#reelSkip').onclick=()=>{clearTimeout(reelT);reelStep();};
   $('#reelExit').onclick=exitReel;
 }
@@ -1269,7 +1291,7 @@ function buildNav(){
    CATS.map(c=>'<button class="navb'+(FILTER===c.id&&!FAVONLY?' on':'')+'" data-f="'+c.id+'">'+
      c.label+'<span class="n">'+LIB.filter(x=>x.cat===c.id).length+'</span></button>').join('')+
    '<div class="sect">Filters</div>'+
-   '<button class="navb'+(FILTER==='origin'&&!FAVONLY?' on':'')+'" data-f="origin">◆ Lok Origin'+
+   '<button class="navb'+(FILTER==='origin'&&!FAVONLY?' on':'')+'" data-f="origin"><i class="g g-gem" aria-hidden="true"></i> Lok Origin'+
      '<span class="n">'+LIB.filter(x=>x.eng==='css'||x.eng==='gl').length+'</span></button>'+
    '<button class="navb'+(FILTER==='txt'&&!FAVONLY?' on':'')+'" data-f="txt">Takes your text'+
      '<span class="n">'+LIB.filter(x=>x.txt).length+'</span></button>'+
@@ -1277,15 +1299,15 @@ function buildNav(){
      '<span class="n">'+LIB.filter(x=>!x.txt).length+'</span></button>'+
    '<button class="navb'+(FILTER==='img'&&!FAVONLY?' on':'')+'" data-f="img">Uses your image'+
      '<span class="n">'+LIB.filter(x=>x.img).length+'</span></button>'+
-   '<button class="navb'+(FAVONLY?' on':'')+'" data-fav="1">★ Favorites'+
+   '<button class="navb'+(FAVONLY?' on':'')+'" data-fav="1"><i class="g g-star" aria-hidden="true"></i> Favorites'+
      '<span class="n">'+FAV.size+'</span></button>'+
     '<div class="sect">Catalog</div>'+
     '<button class="navb" data-jump="1">Libraries<span class="n">'+LIBS.length+'</span></button>'+
     '<a class="navb" href="shelf.html" style="text-decoration:none">The Shelf</a>'+
-    '<button class="navb" data-new="1" style="border-left-color:var(--star);color:var(--star)">✚ New Component</button>'+
+    '<button class="navb" data-new="1" style="border-left-color:var(--star);color:var(--star)"><i class="g g-plus" aria-hidden="true"></i> New Component</button>'+
     (archUnlocked?'<div class="sect" style="margin-top:12px">Archives</div>'+
      '<button class="navb'+(FILTER==='archive'&&!FAVONLY?' on':'')+'" data-f="archive" style="border-left-color:var(--warn);color:'+(FILTER==='archive'?'var(--warn)':'var(--ink3)')+'">'+
-     '📦 The Archive<span class="n">'+LIB.filter(isArchived).length+'</span></button>':'');
+     '<i class="g g-box" aria-hidden="true"></i> The Archive<span class="n">'+LIB.filter(isArchived).length+'</span></button>':'');
   $('#nav').onclick=e=>{
     const b=e.target.closest('button');if(!b)return;
     if(b.dataset.jump){$('#libs').scrollIntoView({block:'start',behavior:'smooth'});closeRail();return;}
@@ -1330,20 +1352,20 @@ function buildGrid(){
   if(FAVONLY){
     const bar=document.createElement('div');
     bar.className='favbar';
-    bar.innerHTML='★ Showing your favorites — <b>'+FAV.size+'</b> saved'+
-      '<button id="favBack">← all demos</button>';
+    bar.innerHTML='<i class="g g-star" aria-hidden="true"></i> Showing your favorites — <b>'+FAV.size+'</b> saved'+
+      '<button id="favBack"><i class="g g-back" aria-hidden="true"></i> all demos</button>';
     host.appendChild(bar);
     bar.querySelector('#favBack').onclick=()=>{
       FAVONLY=false;paintFavCount();buildNav();buildChips();buildGrid();};
   }else if(FILTER==='origin'){
     const bar=document.createElement('div');
     bar.className='favbar';
-    bar.innerHTML='◆ Lok Origin — runs entirely from Lok, no external engine, nothing else to load.';
+    bar.innerHTML='<i class="g g-gem" aria-hidden="true"></i> Lok Origin — runs entirely from Lok, no external engine, nothing else to load.';
     host.appendChild(bar);
   }else if(FILTER==='archive'&&archUnlocked){
     const bar=document.createElement('div');
     bar.className='favbar';
-    bar.innerHTML='📦 The Archive — hidden experiments. These are dev-only, unsupported, and may break.';
+    bar.innerHTML='<i class="g g-box" aria-hidden="true"></i> The Archive — hidden experiments. These are dev-only, unsupported, and may break.';
     host.appendChild(bar);
   }
   const pool=LIB.filter(match);
@@ -1351,7 +1373,7 @@ function buildGrid(){
                    .filter(g=>g.items.length);
   if(!groups.length){
     host.innerHTML='<p class="empty">'+(FAVONLY
-      ?'No favorites yet. Tap ☆ on any demo to save it here.'
+      ?'No favorites yet. Tap <i class="g g-staro" aria-hidden="true"></i> on any demo to save it here.'
       :'Nothing matches that filter.')+'</p>';
     return;
   }
@@ -1370,7 +1392,7 @@ function buildGrid(){
         (c.eng==='css'?'CSS':c.eng==='gl'?'Canvas':CRED[c.eng].n)+'</span>'+
         '<span class="tx '+(c.img?'img':c.txt?'yes':'')+'">'+
         (c.img?'IMG':c.txt?'Aa':'—')+'</span>'+
-        '<span class="cta">'+(dirty(c)?'edited · ':'')+'Open →</span>'+
+        '<span class="cta">'+(dirty(c)?'edited · ':'')+'Open <i class="g g-out" aria-hidden="true"></i></span>'+
         ((c.eng!=='css'&&c.eng!=='gl')
           ?'<span class="cred">powered by <a href="'+CRED[c.eng].u+
             '" target="_blank" rel="noopener">'+CRED[c.eng].n+'</a></span>':'')+
@@ -1397,7 +1419,7 @@ function buildLibs(){
     const fams=L.fam.map(([t,items])=>{total+=items.length;
       return '<div><div class="fam">'+t+' · '+items.length+'</div><div class="pills">'+
         items.map(([n,u])=>'<a class="pill" href="'+u+'" target="_blank" rel="noopener">'+
-          n+' ↗</a>').join('')+'</div></div>';}).join('');
+          n+' <i class="g g-out" aria-hidden="true"></i></a>').join('')+'</div></div>';}).join('');
     return '<article class="lcard"><div class="lhead">'+
       '<h4>'+L.n+'<span class="lic '+(L.ok?'ok':'v')+'">'+L.lic+'</span>'+
       (live?'<span class="lic live">LIVE HERE</span>':'')+'</h4>'+
@@ -1406,7 +1428,7 @@ function buildLibs(){
         '" data-p="'+p.id+'">'+p.id+'</button>').join('')+'</div>'+
       '<div class="cmd" data-cmd="'+esc(cmd)+'">'+esc(cmd)+'</div>'+
       '<div class="row"><button class="ib pri" data-cmd="'+esc(cmd)+'">Copy</button>'+
-      '<a class="ib" href="'+L.u+'" target="_blank" rel="noopener">Full docs ↗</a>'+
+      '<a class="ib" href="'+L.u+'" target="_blank" rel="noopener">Full docs <i class="g g-out" aria-hidden="true"></i></a>'+
       (live?'<button class="ib" data-eng="'+L.eng+'">Demos</button>':'')+'</div>'+
       '</div><div class="lbody">'+fams+'</div></article>';
   }).join('');
@@ -1439,7 +1461,7 @@ function openD(c){
     (c.eng==='css'?'CSS native':c.eng==='gl'?'Canvas / WebGL':CRED[c.eng].n)+'</span>'+
     '<span class="tx '+(c.img?'img':c.txt?'yes':'')+'">'+
     (c.img?'uses your image':c.txt?'takes text':'geometry only')+'</span>';
-  $('#dfav').textContent=FAV.has(c.id)?'★':'☆';
+  $('#dfav').innerHTML=FAV.has(c.id)?'<i class="g g-star" aria-hidden="true"></i>':'<i class="g g-staro" aria-hidden="true"></i>';
   $('#djs').value=get(c,'js');syncLines('jln',$('#djs'));
   $('#dcss').value=get(c,'css');syncLines('cln',$('#dcss'));
   $('#dname').value=c.name;
@@ -1474,7 +1496,7 @@ $('#drawer').addEventListener('click',e=>{
 });
 function buildTags(tags){
   const h=$('#dtags');
-  h.innerHTML=(tags||[]).map(t=>'<span class="tag">'+esc(t)+'<button class="tag-x" data-tag="'+esc(t)+'">✕</button></span>').join('');
+  h.innerHTML=(tags||[]).map(t=>'<span class="tag">'+esc(t)+'<button class="tag-x" data-tag="'+esc(t)+'"><i class="g g-x" aria-hidden="true"></i></button></span>').join('');
 }
 $('#dtags').addEventListener('click',e=>{
   const x=e.target.closest('.tag-x');
@@ -1694,7 +1716,7 @@ const LB_CMDS={
     fn:()=>{if(archUnlocked){$('#lbOut').innerHTML='<div class="lbInfo">Already unlocked.</div>';return;}
      archUnlocked=true;const ov=$('#archOver');ov.classList.add('on');
      setTimeout(()=>ov.classList.add('unlocked'),600);
-     setTimeout(()=>{ov.classList.remove('on');toast('🔓 The Archive unlocked');
+     setTimeout(()=>{ov.classList.remove('on');toast('The Archive unlocked');
       buildNav();buildChips();FILTER='archive';buildGrid();},3400);
      return 'Unlocking The Archive…';}},
   reload:{d:'Remount all components',
@@ -1707,7 +1729,7 @@ const LB_CMDS={
      const p=ARCHIVE_LIB.length-a;
      return 'LIB: '+n+' · Archive hidden: '+a+' · Premium: '+p+' · Total: '+(n+p);}},
   status:{d:'Engine load status',
-    fn:()=>ENGS.map(([k,l])=>'  '+l.padEnd(14)+(LOADED[k]===true?'✓':LOADED[k]==='err'?'✗':'…')).join('\n')},
+    fn:()=>ENGS.map(([k,l])=>'  '+l.padEnd(14)+(LOADED[k]===true?'ok':LOADED[k]==='err'?'failed':'…')).join('\n')},
   origin:{d:'Switch to Lok Origin filter',
     fn:()=>{FILTER='origin';buildNav();buildChips();buildGrid();return 'Lok Origin filter active.';}},
   clear:{d:'Clear console',
@@ -1718,7 +1740,7 @@ const LB_CMDS={
     fn:(a)=>{if(!a){return 'Usage: text <word>';}TEXT=a;scheduleRefresh();return 'Text set to: '+esc(a);}},
   filter:{d:'Switch filter: filter <all|origin|txt|archive>',
     fn:(a)=>{if(!a||!['all','origin','txt','archive'].includes(a))return 'Usage: filter <all|origin|txt|archive>';
-     if(a==='archive'&&!archUnlocked)return '🔒 The Archive is locked.';
+     if(a==='archive'&&!archUnlocked)return 'The Archive is locked.';
      FILTER=a;FAVONLY=false;buildNav();buildChips();buildGrid();return 'Filter: '+a;}}
 };
 let lbHistory=[],lbHi=0;
@@ -1853,7 +1875,7 @@ function buildTray(){
   h.innerHTML=USER_COMP.map((c,i)=>'<div class="sTray-pill" data-idx="'+i+'" draggable="true">'+
     '<span class="sw eng-'+c.eng+' dot"></span>'+
     '<span class="nm">'+esc(c.name||c.id)+'</span>'+
-    '<button class="rm" data-idx="'+i+'">✕</button></div>').join('')+
+    '<button class="rm" data-idx="'+i+'"><i class="g g-x" aria-hidden="true"></i></button></div>').join('')+
     (USER_COMP.length<4?'<div class="sTray-add" id="trayAdd">+</div>':'');
   h.querySelectorAll('.sTray-pill').forEach(el=>{
     el.addEventListener('click',e=>{if(e.target.closest('.rm'))return;
@@ -1927,7 +1949,7 @@ function unlockArchive(){
   setTimeout(()=>ov.classList.add('unlocked'),600);
   setTimeout(()=>{
     ov.classList.remove('on');
-    toast('🔓 The Archive unlocked');
+    toast('The Archive unlocked');
     buildNav();buildChips();
     FILTER='archive';sync();
   },3400);

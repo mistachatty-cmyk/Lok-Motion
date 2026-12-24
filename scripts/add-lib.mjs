@@ -1,6 +1,6 @@
 // Add libraries in one command, no AI needed:  node scripts/add-lib.mjs <npm-name> <kind> "<what it is for>"
 // or a whole list: node scripts/add-lib.mjs --list file.tsv   (name<TAB>kind<TAB>use per line)
-// A library that fails the licence gate is removed again and written to HOLD.md.
+// A library that fails the licence gate is removed again and written to HOLD.local.md (never committed; add it to the owner list).
 import fs from 'fs'; import os from 'os'; import path from 'path'; import {execFileSync} from 'child_process';
 const R=path.resolve(import.meta.dirname,'..'), a=process.argv.slice(2);
 const list=a[0]==='--list'?fs.readFileSync(a[1],'utf8').trim().split('\n').map(l=>l.split('\t')):a.length===3?[a]:null;
@@ -35,7 +35,7 @@ for(const [name,kind,use] of list){
   }catch(e){
     fs.rmSync(out,{recursive:true,force:true});
     const why=String(e.errors?.[0]?.text||e.message).split('\n')[0].slice(0,160);
-    if(e.hold) fs.appendFileSync(R+'/HOLD.md',`\n- ${name}: held by add-lib, ${why}. Clears with a written permissive licence.\n`);
+    if(e.hold) fs.appendFileSync(R+'/HOLD.local.md',`\n- ${name}: held by add-lib, ${why}. Clears with a written permissive licence.\n`);
     console.log(e.hold?'HELD':'FAIL',id,why);
   }
 }

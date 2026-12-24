@@ -10,7 +10,7 @@
   <a href="./" class="back">Lok Motion</a>
   <h1>Pop-ups and menus</h1>
   <p>Our own code, no libraries. Copy <a href="ui/popups.js">popups.js</a> and <a href="ui/popups.css">popups.css</a> into any project.</p>
-  <nav class="tabs"><a href="shelf.html">Shelf</a><a href="popups.html" aria-current="page">Pop-ups and menus</a><a href="finds.html">New builds</a></nav>
+  <nav class="tabs" aria-label="Sections"><a href="shelf.html">Shelf</a><a href="popups.html" aria-current="page">Pop-ups and menus</a><a href="forms.html">Forms and states</a><a href="finds.html">New builds</a></nav>
 </header>
 <main id="grid"></main>
 <footer>Designed by <a href="https://keepsakes.gsix.online">GSix Designs</a>. Powered by <a href="https://gsix.online">Lok Services</a>.</footer>
@@ -21,9 +21,9 @@ const say = (v) => ui.toast(v ? `You picked ${v}` : 'Closed without picking');
 const list = [{ id: 'share', label: 'Share' }, { id: 'rename', label: 'Rename' }, { id: 'locked', label: 'Locked for now', disabled: true }, { id: 'delete', label: 'Delete', danger: true }];
 const card = (name, use, label, run) => {
   const a = document.createElement('article');
-  a.innerHTML = '<div class="stage"><button type="button"></button></div><div class="meta"><h3></h3></div><p></p>';
+  a.innerHTML = '<div class="stage"><button type="button"></button></div><div class="meta"><h2></h2></div><p></p>';
   const b = a.querySelector('button'); b.textContent = label; if (run) run(b);
-  a.querySelector('h3').textContent = name; a.querySelector('p').textContent = use; document.getElementById('grid').append(a);
+  a.querySelector('h2').textContent = name; a.querySelector('p').textContent = use; document.getElementById('grid').append(a);
 };
 const click = (fn) => (b) => { b.onclick = (e) => fn(b, e); };
 card('Confirm box', 'A question that needs an answer before anything happens.', 'Open', click(async () => say(await ui.dialog({ title: 'Leave the game?', text: 'Your run is saved. You can carry on later.', actions: [{ id: 'stay', label: 'Stay' }, { id: 'leave', label: 'Leave' }] }))));

@@ -19,16 +19,16 @@ something that installs into other people's workflows and markets itself while d
 
 | # | Idea | Call | Notes |
 |---|---|---|---|
-| 6 | **@lok Registry** | 🔴 **Priority 1** | The moat. Everything else is a feature; this is a product. |
-| 7 | **MCP Server** | 🔴 **Priority 1** | Registry's distribution arm. Ships right behind it. |
-| 9 | **Recorder + Social Export** | 🟠 **Priority 2** | Streamlined. Full platform resolution matrix + AdSense sizes. |
-| 10 | **Weekly Effect Drop** | 🟠 **Priority 2** | Confirmed permanent. Needs 4+ week backlog before launch. |
-| 4 | **Permalinks** | 🟡 Greenlit | Moves earlier than expected — see §2. |
-| 3 | **Timing Panel** | 🟡 Greenlit | |
-| 5 | **React/JSX Toggle** | 🟡 Greenlit | |
-| 2 | **Combo Lab** | 🟡 Greenlit, scoped down | Explore implementation. Don't overload. See §3.8. |
-| 8 | **Brand Kits** | ⏸️ **Paused** | Unpause trigger identified — see §5. |
-| 1 | **Lok Draw** | 📦 **Archived** | Full concept preserved in §5. |
+| 6 | **@lok Registry** | [high] **Priority 1** | The moat. Everything else is a feature; this is a product. |
+| 7 | **MCP Server** | [high] **Priority 1** | Registry's distribution arm. Ships right behind it. |
+| 9 | **Recorder + Social Export** | [medium] **Priority 2** | Streamlined. Full platform resolution matrix + AdSense sizes. |
+| 10 | **Weekly Effect Drop** | [medium] **Priority 2** | Confirmed permanent. Needs 4+ week backlog before launch. |
+| 4 | **Permalinks** | [part] Greenlit | Moves earlier than expected — see §2. |
+| 3 | **Timing Panel** | [part] Greenlit | |
+| 5 | **React/JSX Toggle** | [part] Greenlit | |
+| 2 | **Combo Lab** | [part] Greenlit, scoped down | Explore implementation. Don't overload. See §3.8. |
+| 8 | **Brand Kits** | [paused] **Paused** | Unpause trigger identified — see §5. |
+| 1 | **Lok Draw** | [packaged] **Archived** | Full concept preserved in §5. |
 
 ---
 
@@ -133,7 +133,7 @@ cheapest sharing mechanism that exists — no account, no export, just a link.
 **Scope**
 - URL-encode: component id, text, engine, edited CSS/JS (compressed), timing params
 - "Copy link" button in the drawer
-- Long edits → LZ-compress before encoding; if still too long, fall back to "copy code instead"
+- Long edits -> LZ-compress before encoding; if still too long, fall back to "copy code instead"
 - Open Graph image per permalink (see §6.4 — this doubles as a marketing surface)
 
 **Effort:** low-medium. **Risk:** low.
@@ -192,7 +192,7 @@ Not all 130 demos can be recorded the same way.
 
 - **Canvas / WebGL / Three.js / Matter.js** (38 components) — `canvas.captureStream()` works
   natively. Pixel-perfect at any resolution. **These are also the most visually impressive ones.**
-- **CSS / DOM** (92 components) — cannot be captured directly. Options are DOM→canvas rasterization
+- **CSS / DOM** (92 components) — cannot be captured directly. Options are DOM->canvas rasterization
   per frame (slow, font issues) or `getDisplayMedia` screen capture (works but prompts and captures
   browser chrome).
 
@@ -200,7 +200,7 @@ Not all 130 demos can be recorded the same way.
 
 | Phase | Coverage | Method |
 |---|---|---|
-| **A** | 38 canvas/GL/3D/physics demos | `captureStream()` → WebCodecs → MP4. Ship this first. |
+| **A** | 38 canvas/GL/3D/physics demos | `captureStream()` -> WebCodecs -> MP4. Ship this first. |
 | **B** | Top ~20 CSS demos | Author an optional `drawFrame(ctx, t, w, h)` canvas variant per component. Real work, pixel-perfect result. |
 | **C** | Everything else | `getDisplayMedia` fallback, clearly labeled as lower quality. |
 
@@ -356,7 +356,7 @@ Second: **permalinks**, because two later priorities are blocked on it and it's 
 
 ## 5. Archive — preserved, not deleted
 
-### 📦 Lok Draw
+### [packaged] Lok Draw
 Pull Lokbook's drawing engine into Lok Motion. Sketch a path; it exports as an SVG
 `stroke-dashoffset` reveal, a Matter.js body outline, or a GSAP MotionPath. **Your drawing
 becomes the animation.**
@@ -366,7 +366,7 @@ that connects Lok Motion structurally to Lokbook rather than just by branding.
 
 *Revisit when:* Combo Lab ships. Both are canvas-composition problems and will share machinery.
 
-### ⏸️ Brand Kits
+### [paused] Brand Kits
 Save a palette + font + word once; every demo on the site adopts it.
 
 **Unpause trigger — worth flagging now:** Brand Kits is a hard dependency for **Partner Preset

@@ -46,18 +46,18 @@ rehosted. Clicking a catalog pill opens the vendor's own documentation page.
 
 | Library | License status | Verified |
 |---|---|---|
-| Anime.js | MIT | ✅ |
-| Motion | MIT | ✅ |
-| Lenis | MIT | ✅ |
-| Three.js | MIT | ✅ |
-| shadcn/ui | MIT | ✅ |
-| Magic UI | MIT | ✅ |
-| Three.js | MIT | ✅ |
-| Matter.js | MIT | ✅ |
-| GSAP | Reported free under Webflow | ⚠️ **VERIFY** |
-| React Bits | — | ⚠️ **VERIFY** |
-| Kokonut UI | — | ⚠️ **VERIFY** |
-| Aceternity UI | — | ⚠️ **VERIFY** |
+| Anime.js | MIT | [done] |
+| Motion | MIT | [done] |
+| Lenis | MIT | [done] |
+| Three.js | MIT | [done] |
+| shadcn/ui | MIT | [done] |
+| Magic UI | MIT | [done] |
+| Three.js | MIT | [done] |
+| Matter.js | MIT | [done] |
+| GSAP | Reported free under Webflow | Warning: **VERIFY** |
+| React Bits | — | Warning: **VERIFY** |
+| Kokonut UI | — | Warning: **VERIFY** |
+| Aceternity UI | — | Warning: **VERIFY** |
 
 ### Open items
 

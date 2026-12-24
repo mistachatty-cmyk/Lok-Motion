@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lok Motion: forms and states</title>
+<link rel="stylesheet" href="shelf/shelf.css"><link rel="stylesheet" href="ui/forms.css">
+</head>
+<body class="forms-page">
+<header>
+  <a href="./" class="back">Lok Motion</a>
+  <h1>Forms and states</h1>
+  <p>Our own code, no libraries. Copy <a href="ui/forms.js">forms.js</a> and <a href="ui/forms.css">forms.css</a> into any project.</p>
+  <nav class="tabs" aria-label="Sections"><a href="shelf.html">Shelf</a><a href="popups.html">Pop-ups and menus</a><a href="forms.html" aria-current="page">Forms and states</a><a href="finds.html">New builds</a></nav>
+</header>
+<main id="grid"></main>
+<footer>Designed by <a href="https://keepsakes.gsix.online">GSix Designs</a>. Powered by <a href="https://gsix.online">Lok Services</a>.</footer>
+<script type="module">
+import * as ui from './ui/forms.js';
+import './shelf/owner.js';
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const card = (name, use, ...parts) => {
+  const a = document.createElement('article');
+  a.innerHTML = '<div class="stage"></div><div class="meta"><h2></h2></div><p></p>';
+  a.querySelector('.stage').append(...parts); a.querySelector('h2').textContent = name; a.querySelector('p').textContent = use;
+  document.getElementById('grid').append(a); return a.querySelector('.stage');
+};
+const name = ui.field({ label: 'Player name', hint: '3 letters or more', max: 16, check: (v) => (v.trim().length < 3 ? 'Too short. Use 3 letters or more.' : '') });
+const mail = ui.field({ label: 'Email', type: 'email', autocomplete: 'email', hint: 'For your receipt only', check: (v) => (/^\S+@\S+\.\S+$/.test(v) ? '' : 'That does not look like an email address.') });
+const send = ui.busy('Join', async () => { const ok = [name.validate(), mail.validate()].every(Boolean); if (ok) await wait(900); return ok; }, { done: 'Joined', failed: 'Check the fields' });
+card('Sign-up fields', 'Says what is wrong in plain words, then confirms when it is right. Try pressing Join empty.', name, mail, send);
+card('Message box', 'Counts down the room left.', ui.field({ label: 'Note to the crew', type: 'area', max: 120, hint: 'Shown to your crew' }));
+card('Switches and picks', 'Big targets, keyboard ready.', ui.toggle('Sound', true), ui.toggle('Reduced motion'), ui.segmented('Difficulty', ['Calm', 'Normal', 'Hard']));
+card('Number stepper', 'Stops at its limits and says so by dimming.', ui.stepper('Tickets', { min: 1, max: 8, value: 2 }));
+card('Save button', 'Shows it is working and cannot be pressed twice.', ui.busy('Save changes', () => wait(1200)), ui.busy('Save while offline', async () => { await wait(1000); return false; }));
+card('Loading rows', 'Placeholders in the shape of what is coming.', ui.skeleton(3));
+const empty = () => ui.state('empty', { title: 'No saves yet', text: 'Play one round and it shows up here.', action: 'Start a round', run: (e) => e.target.closest('.lf-state').replaceWith(loading()) });
+const loading = () => { const s = ui.skeleton(2); setTimeout(() => s.replaceWith(empty()), 1500); return s; };
+card('Empty state', 'Nothing yet, and what to do about it.', empty());
+const broke = () => ui.state('error', { title: 'Could not load scores', text: 'Check your connection.', action: 'Try again', run: (e) => { const s = ui.skeleton(2); e.target.closest('.lf-state').replaceWith(s); setTimeout(() => s.replaceWith(broke()), 1400); } });
+card('Error state', 'What happened and a way back.', broke());
+const bar = ui.progress('Uploading'); let p = 0;
+setInterval(() => { p = p >= 100 ? 0 : p + 4; bar.set(p); }, 220);
+card('Progress bar', 'For anything that takes more than a moment.', bar);
+</script>
+<script src="https://gsix.online/lok-switch.js" defer></script>
+</body>
+</html>

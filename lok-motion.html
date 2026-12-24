@@ -1384,7 +1384,7 @@ function mount(host,c){
   if(LOADED[c.eng]!==true){
     host.classList.add('err');
     host.innerHTML=LOADED[c.eng]==='err'
-      ? `⚠ ${CRED[c.eng].n} failed to load<br><span style="color:#565C6E">check network / CDN access</span>`
+      ? `${CRED[c.eng].n} failed to load<br><span style="color:#565C6E">check network / CDN access</span>`
       : `connecting to ${CRED[c.eng].n}…`;
     return;
   }
@@ -1394,7 +1394,7 @@ function mount(host,c){
     if(box._stop)LIVE.add(box._stop);
   }catch(e){
     host.classList.add('err');
-    host.innerHTML='⚠ '+esc(e.message);
+    host.innerHTML=''+esc(e.message);
   }
 }
 
