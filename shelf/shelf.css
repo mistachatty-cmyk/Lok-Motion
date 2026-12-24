@@ -42,3 +42,4 @@ footer{color:#7b839b;padding-bottom:40px}
 .x-in{width:220px}.x-cal input{display:none}.x-cal{transform:scale(.68);transform-origin:center}
 .x-md{font-size:12px;text-align:left;max-width:92%;overflow-wrap:anywhere}.x-md h3{font-size:15px}.x-code{text-align:left;font-size:13px;color:#E9EBF1}.x-code .keyword{color:#FF6B9D}.x-code .function{color:#5EEAD4}.x-code .operator,.x-code .punctuation{color:#FFB454}
 .x-chip{padding:6px 14px;border-radius:8px;color:#fff;font-weight:700}.x-row{display:flex;gap:6px}.x-row i{width:26px;height:26px;border-radius:7px}.x-tour{color:#10131a}
+.tabs a{border:1px solid #2a3142;border-radius:999px;padding:7px 13px;text-decoration:none;white-space:nowrap;color:#c9cede}.tabs a[aria-current]{background:#5EEAD4;color:#08110f;border-color:#5EEAD4}

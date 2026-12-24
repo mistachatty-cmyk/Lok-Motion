@@ -178,3 +178,13 @@ Entries marked **VERIFY** have unconfirmed license terms. Confirm before client 
 `node scripts/shelf-mcp.mjs "text reveal"` searches it. Run with no words it is an MCP server (`find_library`). `python3 scripts/check-shelf.py` tests every card at phone size. `python3 scripts/credits.py` rebuilds CREDITS.md.
 
 **Copy rule:** only libraries with a clear written permission are copied in. The rest wait in [HOLD.md](HOLD.md). Run `python3 scripts/license-gate.py`.
+
+## Cheap upkeep (no AI needed)
+
+- Add a library: `node scripts/add-lib.mjs <npm-name> <kind> "<use>"`, or `--list file.tsv`. It checks the licence, copies it, updates credits, and holds anything unclear in `HOLD.md`.
+- Refresh the New builds tab: `python3 scripts/finds.py`. Links and titles only; it reads each repo's licence.
+- Pop-ups and menus: `ui/popups.js` and `ui/popups.css`, our own code, shown on `popups.html`.
+
+## Releasing
+
+Automatic deploys are off and `vercel.json` cancels builds. After Eric approves a release, deploy from a one-off `release/...` branch where `ignoreCommand` is `exit 1`. Never merge that branch.

@@ -132,6 +132,8 @@ The Shelf runs other people's work. Thank you to every author below. Licence tex
 | colorthief | Lokesh Dhakar | MIT | https://github.com/lokesh/color-thief |
 | gifenc | Matt DesLauriers | MIT | https://github.com/mattdesl/gifenc |
 | stats.js | mrdoob | MIT | https://github.com/mrdoob/stats.js |
+| tippy.js | atomiks | MIT | https://github.com/atomiks/tippyjs |
+| micromodal | Indrashish Ghosh | ISC | https://github.com/ghosh/micromodal |
 
 ## Linked, not copied
 

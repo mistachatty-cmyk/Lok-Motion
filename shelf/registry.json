@@ -301,7 +301,7 @@
    "file": "vendor/postprocessing/index.js",
    "home": "https://github.com/pmndrs/postprocessing",
    "needs": "",
-   "author": "Raoul van R\u00fcschen",
+   "author": "Raoul van Rüschen",
    "source": "https://github.com/pmndrs/postprocessing",
    "basis": "licence file"
   },
@@ -381,7 +381,7 @@
    "file": "vendor/vanilla-tilt/index.js",
    "home": "https://github.com/micku7zu/vanilla-tilt.js#readme",
    "needs": "",
-   "author": "Sergiu \u0218andor",
+   "author": "Sergiu Șandor",
    "source": "https://github.com/micku7zu/vanilla-tilt.js",
    "basis": "licence file"
   },
@@ -429,7 +429,7 @@
    "file": "vendor/paper/index.js",
    "home": "http://paperjs.org",
    "needs": "",
-   "author": "J\u00fcrg Lehni",
+   "author": "Jürg Lehni",
    "source": "https://github.com/paperjs/paper.js",
    "basis": "licence file"
   },
@@ -621,7 +621,7 @@
    "file": "vendor/nouislider/index.js",
    "home": "https://github.com/leongersen/noUiSlider",
    "needs": "",
-   "author": "L\u00e9on Gersen",
+   "author": "Léon Gersen",
    "source": "https://github.com/leongersen/noUiSlider",
    "basis": "licence file"
   },
@@ -1829,7 +1829,7 @@
    "file": "vendor/muuri/index.js",
    "home": "https://muuri.dev/",
    "needs": "",
-   "author": "Niklas R\u00e4m\u00f6",
+   "author": "Niklas Rämö",
    "source": "https://github.com/haltu/muuri",
    "basis": "licence file"
   },
@@ -2361,6 +2361,38 @@
    "home": "https://github.com/pmndrs/uikit",
    "why": "Licence not checked yet.",
    "clears": "Read its licence file."
+  },
+  {
+   "id": "tippy.js",
+   "name": "tippy.js",
+   "kind": "controls",
+   "use": "Tooltips and small pop ups",
+   "license": "MIT",
+   "version": "6.3.7",
+   "kb": 44,
+   "host": "vendored",
+   "file": "vendor/tippy.js/index.js",
+   "home": "https://atomiks.github.io/tippyjs/",
+   "needs": "",
+   "author": "atomiks",
+   "source": "https://github.com/atomiks/tippyjs",
+   "basis": "licence file"
+  },
+  {
+   "id": "micromodal",
+   "name": "micromodal",
+   "kind": "controls",
+   "use": "Tiny accessible pop up windows",
+   "license": "ISC",
+   "version": "0.7.0",
+   "kb": 9,
+   "host": "vendored",
+   "file": "vendor/micromodal/index.js",
+   "home": "https://github.com/ghosh/micromodal",
+   "needs": "",
+   "author": "Indrashish Ghosh",
+   "source": "https://github.com/ghosh/micromodal",
+   "basis": "declared"
   }
  ]
 }

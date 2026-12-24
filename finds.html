@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lok Motion: new AI builds</title>
+<link rel="stylesheet" href="shelf/shelf.css">
+</head>
+<body>
+<header>
+  <a href="./" class="back">Lok Motion</a>
+  <h1>New builds</h1>
+  <p>Made by other people with Opus 5.6, Fable 5.2 and Astra 6.3. Look, learn, beat them. "Code free to copy" means the repo's licence allows it, with credit. Check pictures and sound separately.</p>
+  <nav class="tabs"><a href="shelf.html">Shelf</a><a href="popups.html">Pop-ups and menus</a><a href="finds.html" aria-current="page">New builds</a></nav>
+  <input id="q" type="search" placeholder="Search title or maker" aria-label="Search builds">
+  <nav id="chips"></nav>
+  <p id="count" aria-live="polite"></p>
+</header>
+<main id="grid"></main>
+<div style="text-align:center;padding:14px"><button id="more" type="button">Show more</button></div>
+<footer>Lists by their curators (CC0). Every build belongs to its maker. Designed by <a href="https://keepsakes.gsix.online">GSix Designs</a>. Powered by <a href="https://gsix.online">Lok Services</a>.</footer>
+<script type="module">
+const {updated,items}=await(await fetch('shelf/finds.json')).json();
+const $=id=>document.getElementById(id), el=(t,p={})=>Object.assign(document.createElement(t),p);
+let model='All', free=true, shown=30;
+function draw(){
+  const q=$('q').value.toLowerCase();
+  const l=items.filter(i=>(model==='All'||i.model===model)&&(!free||i.ok)&&(i.title+' '+i.by).toLowerCase().includes(q));
+  $('count').textContent=`${l.length} builds. List updated ${updated}.`;
+  $('grid').replaceChildren(...l.slice(0,shown).map(i=>{
+    const a=el('article'), h=el('h3',{textContent:i.title}), p=el('p',{textContent:`${i.model}${i.by?' by '+i.by:''}`}), r=el('div',{className:'row'});
+    r.append(el('a',{href:i.url,textContent:'Open',rel:'noopener noreferrer',target:'_blank'}));
+    if(i.repo) r.append(el('a',{href:'https://github.com/'+i.repo,textContent:'Code',rel:'noopener noreferrer',target:'_blank'}));
+    r.append(el('span',{className:'lic',textContent:i.ok?'Code free to copy: '+i.license:'Look only'}));
+    a.append(h,p,r); return a;
+  }));
+  $('more').hidden=l.length<=shown;
+}
+const chip=(t,on,fn)=>{const b=el('button',{type:'button',textContent:t});b.setAttribute('aria-pressed',on);b.onclick=()=>{fn();shown=30;chips();draw()};return b};
+function chips(){$('chips').replaceChildren(...['All','Opus 5.6','Fable 5.2','Astra 6.3'].map(m=>chip(m,m===model,()=>model=m)),chip('Free to copy only',free,()=>free=!free))}
+$('q').oninput=()=>{shown=30;draw()}; $('more').onclick=()=>{shown+=30;draw()};
+chips(); draw();
+</script>
+</body>
+</html>

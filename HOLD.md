@@ -26,3 +26,5 @@ The rule (2026-12-24): copy in only what has a clear written permission. Everyth
 | gl-transitions | MIT, per file | Each effect file can name its own licence. | Check each file header and copy the MIT ones. |
 
 `python3 scripts/license-gate.py` checks every copied library and the code bundled inside it.
+
+- mmenu-js: held by add-lib, licence is CC-BY-NC-4.0. Clears with a written permissive licence.
