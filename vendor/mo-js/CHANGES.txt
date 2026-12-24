@@ -1,0 +1,2 @@
+Lok Motion change to mo-js 0.288.2: build/mo.js took the global object with "function() { return this; }()", which is undefined in an ES module.
+Replaced with globalThis before bundling with esbuild (define global=globalThis). No other change.

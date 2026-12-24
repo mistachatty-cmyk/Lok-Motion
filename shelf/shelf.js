@@ -1,9 +1,10 @@
 import { EXAMPLES } from './examples.js';
 import { MORE } from './more.js';
 import { MORE2 } from './more2.js';
+import { MORE3 } from './more3.js';
 import { RECIPES } from './recipes.js';
 import { owner } from './owner.js';
-Object.assign(EXAMPLES, MORE, MORE2);
+Object.assign(EXAMPLES, MORE, MORE2, MORE3);
 const base = new URL('../', import.meta.url);
 const registry = await (await fetch(new URL('shelf/registry.json', base))).json();
 // Anything on hold is for the owner view only.
@@ -13,10 +14,6 @@ const TAGS = { all: 'Everything', cleared: 'Cleared', link: 'Link only', hold: '
 let tag = 'all';
 // Why a stored library has no running example here.
 const NOTES = {
-  'barba-core': 'Animates between whole pages, so it needs a multi-page site to show.',
-  vgpu: 'Needs a device with WebGPU. Example to come.', typegpu: 'Needs a device with WebGPU. Example to come.',
-  curtainsjs: 'Turns page pictures into WebGL planes. Example to come.',
-  'lottiefiles-dotlottie-web': 'Plays Lottie files and fetches its engine on first use. Needs our own animation file.',
   'rive-app-canvas': 'Plays .riv files made in the Rive editor. Needs our own file.',
   'mediapipe-tasks-vision': 'Camera tracking. Needs model files and camera permission.',
   'workbox-window': 'Offline support for installed sites. Works behind the page, with nothing to see.',

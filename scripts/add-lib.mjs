@@ -22,7 +22,7 @@ for(const [name,kind,use] of list){
     const dir=`${W}/node_modules/${name}`, pj=JSON.parse(fs.readFileSync(dir+'/package.json'));
     if(!OK.test(String(pj.license))) throw Object.assign(new Error(`licence is ${pj.license??'not stated'}`),{hold:true});
     fs.writeFileSync(W+'/entry.js',`import * as ns from '${name}'; export * from '${name}'; export default (ns.default ?? ns);`);
-    const r=await esbuild.build({absWorkingDir:W,entryPoints:['entry.js'],bundle:true,format:'esm',minify:true,outfile:`${out}/index.js`,legalComments:'eof',metafile:true,logLevel:'silent',loader:{'.css':'empty','.wasm':'file'},define:{'process.env.NODE_ENV':'"production"'}});
+    const r=await esbuild.build({absWorkingDir:W,entryPoints:['entry.js'],bundle:true,format:'esm',minify:true,outfile:`${out}/index.js`,legalComments:'eof',metafile:true,logLevel:'silent',loader:{'.css':'empty','.wasm':'file'},define:{'process.env.NODE_ENV':'"production"',global:'globalThis'}});
     const lf=licFile(dir);
     fs.writeFileSync(out+'/LICENSE',lf?fs.readFileSync(path.join(dir,lf)):`The npm package ships no licence file. Its package.json declares ${pj.license}. See the source repository for the full text.\n`);
     const deps=[...new Set(Object.keys(r.metafile.inputs).map(p=>p.match(/.*node_modules\/((@[^/]+\/)?[^/]+)/)?.[1]).filter(d=>d&&d!==name))].sort();

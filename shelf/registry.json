@@ -1596,8 +1596,7 @@
    "needs": "",
    "author": "LegoMushroom",
    "source": "https://github.com/legomushroom/mojs",
-   "basis": "declared",
-   "broken": "Stored. Our bundled copy fails to start; still to fix."
+   "basis": "declared"
   },
   {
    "id": "wobble",

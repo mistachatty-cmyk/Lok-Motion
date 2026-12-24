@@ -8,7 +8,7 @@ srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Q, dir
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 bad = []
 with sync_playwright() as p:
-    b = p.chromium.launch(args=["--use-gl=swiftshader", "--enable-unsafe-swiftshader"])
+    b = p.chromium.launch(args=["--use-gl=swiftshader", "--enable-unsafe-swiftshader", "--enable-unsafe-webgpu", "--enable-features=Vulkan", "--use-vulkan=swiftshader", "--use-webgpu-adapter=swiftshader"])
     g = b.new_page(viewport={"width": 390, "height": 844})
     g.on("pageerror", lambda e: bad.append("page: " + str(e)[:150]))
     g.on("console", lambda m: m.type == "error" and bad.append("console: " + m.text[:150]))

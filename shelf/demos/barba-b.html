@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Second page</title>
+<style>html,body{margin:0;height:100%;background:#0A0B0E;color:#0A0B0E;font:700 18px system-ui;overflow:hidden}main{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#FFB454}a{color:#fff;background:#0A0B0E;border-radius:99px;padding:12px 22px;min-height:20px;text-decoration:none}</style>
+<body data-barba="wrapper"><main data-barba="container" data-barba-namespace="b"><div>Second page</div><a href="barba-a.html">Go back</a></main>
+<script type="module">
+import barba from '../../vendor/barba-core/index.js';
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const slide = (el, from, to) => el.animate([{ transform: `translateX(${from})` }, { transform: `translateX(${to})` }], { duration: still ? 1 : 420, easing: 'cubic-bezier(.7,0,.2,1)', fill: 'forwards' }).finished;
+barba.init({ transitions: [{ leave: (d) => slide(d.current.container, '0', '-100%'), enter: (d) => { d.current.container.style.display = 'none'; return slide(d.next.container, '100%', '0'); } }] });
+</script></body></html>
