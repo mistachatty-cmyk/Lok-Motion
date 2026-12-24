@@ -1,7 +1,7 @@
 """Refresh shelf/finds.json: new builds made with the newest AI models, with each repo's licence. No AI needed.
-Run: python3 scripts/finds.py
+Run: python3 scripts/finds.py [private.json]   (the look-only builds go to private.json, never into this repo)
 Reads public lists (CC0), keeps links and titles only. Nothing is copied; "ok" means the repo's own licence allows copying."""
-import json, pathlib, re, subprocess, tempfile, datetime
+import json, pathlib, re, subprocess, sys, tempfile, datetime
 from concurrent.futures import ThreadPoolExecutor
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LISTS = [("Opus 5.6", "fengyiqicoder/awesome-opus-5.6", "data/works.json"),
@@ -59,6 +59,10 @@ for i in items:
     i["license"] = lic.get(i["repo"], "no code shared")
     i["ok"] = i["license"] in OK
 items.sort(key=lambda i: (not i["ok"], -(i["likes"] or 0)))
-(ROOT / "shelf/finds.json").write_text(json.dumps({"updated": str(datetime.date.today()), "items": items}, indent=0, ensure_ascii=False))
+for i in items:  # these become links, so only web addresses
+    for k in ("url", "repo"):
+        if i.get(k) and not str(i[k]).startswith(("https://", "http://")): i[k] = ""
+(ROOT / "shelf/finds.json").write_text(json.dumps({"updated": str(datetime.date.today()), "items": [i for i in items if i["ok"]]}, indent=0, ensure_ascii=False))
+if len(sys.argv) > 1: pathlib.Path(sys.argv[1]).write_text(json.dumps([i for i in items if not i["ok"]], ensure_ascii=False))
 from collections import Counter
 print(len(items), "builds,", sum(i["ok"] for i in items), "with code we may copy;", dict(Counter(i["model"] for i in items if i["ok"])))

@@ -12,7 +12,7 @@ article{background:#10131a;border:1px solid #222838;border-radius:16px;padding:1
 .meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}h3{margin:0;font-size:14px;overflow-wrap:anywhere}
 .lic{font-size:11px;border:1px solid #2a3142;border-radius:6px;padding:1px 6px;color:#9aa2b8}
 .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.row button{padding:5px 11px}
-#links{list-style:none;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}#links li{border:1px solid #222838;border-radius:12px;padding:12px;color:#9aa2b8}
+#held-list,#links{list-style:none;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}#held-list li,#links li{border:1px solid #222838;border-radius:12px;padding:12px;color:#9aa2b8}
 footer{color:#7b839b;padding-bottom:40px}
 .stage>canvas,.stage>svg{max-width:100%}.x-fill{position:absolute;inset:0}.x-pad{padding:30px 12px 12px}
 .x-word{position:relative;font:900 30px/1.1 Archivo,system-ui,sans-serif;letter-spacing:-.02em;color:#fff;text-shadow:0 0 22px rgba(94,234,212,.55);font-variant-numeric:tabular-nums}.x-word i{display:inline-block;font-style:normal}
@@ -43,3 +43,4 @@ footer{color:#7b839b;padding-bottom:40px}
 .x-md{font-size:12px;text-align:left;max-width:92%;overflow-wrap:anywhere}.x-md h3{font-size:15px}.x-code{text-align:left;font-size:13px;color:#E9EBF1}.x-code .keyword{color:#FF6B9D}.x-code .function{color:#5EEAD4}.x-code .operator,.x-code .punctuation{color:#FFB454}
 .x-chip{padding:6px 14px;border-radius:8px;color:#fff;font-weight:700}.x-row{display:flex;gap:6px}.x-row i{width:26px;height:26px;border-radius:7px}.x-tour{color:#10131a}
 .tabs a{border:1px solid #2a3142;border-radius:999px;padding:7px 13px;text-decoration:none;white-space:nowrap;color:#c9cede}.tabs a[aria-current]{background:#5EEAD4;color:#08110f;border-color:#5EEAD4}
+.switch{display:flex;justify-content:flex-end;gap:0;margin-top:10px}.switch a{border:1px solid #2a3142;padding:8px 14px;text-decoration:none;color:#c9cede;min-height:38px}.switch a:first-child{border-radius:999px 0 0 999px}.switch a:last-child{border-radius:0 999px 999px 0}.switch a[aria-current]{background:#F5C96A;border-color:#F5C96A;color:#14100a}.tag{font-size:11px;border-radius:6px;padding:1px 6px;border:1px solid #6b5420;color:#F5C96A}

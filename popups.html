@@ -16,6 +16,7 @@
 <footer>Designed by <a href="https://keepsakes.gsix.online">GSix Designs</a>. Powered by <a href="https://gsix.online">Lok Services</a>.</footer>
 <script type="module">
 import * as ui from './ui/popups.js';
+import './shelf/owner.js';
 const say = (v) => ui.toast(v ? `You picked ${v}` : 'Closed without picking');
 const list = [{ id: 'share', label: 'Share' }, { id: 'rename', label: 'Rename' }, { id: 'locked', label: 'Locked for now', disabled: true }, { id: 'delete', label: 'Delete', danger: true }];
 const card = (name, use, label, run) => {
@@ -33,5 +34,6 @@ card('Wheel menu', 'Choices in a ring around your finger, for games and drawing.
 card('Toast with undo', 'A short note that leaves by itself. Touch it to pause.', 'Remove item', click(async () => { if (await ui.toast('Item removed', { action: { id: 'undo', label: 'Undo' } })) ui.toast('Back again'); }));
 card('Hold to delete', 'For anything that cannot be undone. A tap does nothing.', 'Hold to delete', (b) => ui.hold(b, () => ui.toast('Deleted')));
 </script>
+<script src="https://gsix.online/lok-switch.js" defer></script>
 </body>
 </html>

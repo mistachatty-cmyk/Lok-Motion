@@ -2,9 +2,15 @@ import { EXAMPLES } from './examples.js';
 import { MORE } from './more.js';
 import { MORE2 } from './more2.js';
 import { RECIPES } from './recipes.js';
+import { owner } from './owner.js';
 Object.assign(EXAMPLES, MORE, MORE2);
 const base = new URL('../', import.meta.url);
-const { items } = await (await fetch(new URL('shelf/registry.json', base))).json();
+const registry = await (await fetch(new URL('shelf/registry.json', base))).json();
+// Anything on hold is for the owner view only.
+const items = owner ? [...registry.items, ...(owner.extra.libs || [])] : registry.items.filter((i) => i.host !== 'hold');
+const tagOf = (i) => (i.host === 'vendored' ? 'cleared' : i.host === 'link' ? 'link' : 'hold');
+const TAGS = { all: 'Everything', cleared: 'Cleared', link: 'Link only', hold: 'On hold' };
+let tag = 'all';
 const KINDS = { all: 'All', text: 'Text', motion: 'Motion', shaders: 'Backgrounds and shaders', '3d': '3D and depth', drawing: 'Drawing', data: 'Data', controls: 'Controls', particles: 'Particles and physics', sound: 'Sound', media: 'Media and share', tools: 'Colour and tools' };
 const $ = (s) => document.querySelector(s);
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -33,7 +39,7 @@ let kind = 'all';
 
 function paint() {
   const q = $('#q').value.trim().toLowerCase();
-  const show = items.filter((i) => (kind === 'all' || i.kind === kind) && `${i.name} ${i.use}`.toLowerCase().includes(q));
+  const show = items.filter((i) => (kind === 'all' || i.kind === kind) && (tag === 'all' || tagOf(i) === tag) && `${i.name} ${i.use || ''}`.toLowerCase().includes(q));
   watch.disconnect(); [...running.keys()].forEach(stop);
   const grid = $('#grid'); grid.replaceChildren();
   for (const i of show.filter((x) => x.host === 'vendored').sort((a, b) => !!EXAMPLES[b.id] - !!EXAMPLES[a.id])) {
@@ -48,7 +54,7 @@ function paint() {
     else if (still) { stage.innerHTML = '<button type="button">Play example</button>'; stage.firstChild.onclick = () => { stage.replaceChildren(); start(stage, i); }; }
     else watch.observe(stage);
   }
-  const mix = RECIPES.filter((r) => kind === 'all' && `${r.name} ${r.how} ${r.libs.join(' ')}`.toLowerCase().includes(q));
+  const mix = RECIPES.filter((r) => kind === 'all' && (tag === 'all' || tag === 'cleared') && `${r.name} ${r.how} ${r.libs.join(' ')}`.toLowerCase().includes(q));
   $('#recipes').hidden = !mix.length;
   const rg = $('#recipe-grid'); rg.replaceChildren();
   for (const r of mix) {
@@ -57,6 +63,9 @@ function paint() {
     const stage = card.querySelector('.stage'); stage.item = r; rg.append(card);
     if (still) { stage.innerHTML = '<button type="button">Play example</button>'; stage.firstChild.onclick = () => { stage.replaceChildren(); start(stage, r); }; } else watch.observe(stage);
   }
+  const held = show.filter((x) => x.host === 'hold');
+  $('#held').hidden = !held.length;
+  $('#held-list').innerHTML = held.map((i) => `<li><a href="${i.home}" target="_blank" rel="noopener">${i.name}</a> <span class="tag">On hold</span> <span class="lic">${i.license}</span><br>${i.why || i.use}${i.clears ? `<br>Clears when: ${i.clears}` : ''}${i.cdn ? `<br><a href="${i.cdn}" target="_blank" rel="noopener">Try from the public CDN</a>` : ''}</li>`).join('');
   const links = show.filter((x) => x.host === 'link');
   $('#linked').hidden = !links.length;
   $('#links').innerHTML = links.map((i) => `<li><a href="${i.home}" target="_blank" rel="noopener">${i.name}</a> <span class="lic">${i.license}</span><br>${i.use}. ${i.why}.</li>`).join('');
@@ -64,4 +73,10 @@ function paint() {
 $('#kinds').innerHTML = Object.entries(KINDS).map(([k, l]) => `<button type="button" data-k="${k}" aria-pressed="${k === kind}">${l}</button>`).join('');
 $('#kinds').onclick = (e) => { if (!e.target.dataset.k) return; kind = e.target.dataset.k; document.querySelectorAll('#kinds button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.k === kind)); paint(); };
 $('#q').oninput = paint;
+if (owner) {
+  const nav = Object.assign(document.createElement('nav'), { id: 'tags' });
+  const draw = () => { nav.innerHTML = Object.entries(TAGS).map(([k, l]) => `<button type="button" data-t="${k}" aria-pressed="${k === tag}">${l}</button>`).join(''); };
+  nav.onclick = (e) => { if (!e.target.dataset.t) return; tag = e.target.dataset.t; draw(); paint(); };
+  draw(); $('#kinds').after(nav);
+}
 paint();
