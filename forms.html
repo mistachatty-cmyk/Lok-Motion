@@ -21,7 +21,7 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const card = (name, use, ...parts) => {
   const a = document.createElement('article');
   a.innerHTML = '<div class="stage"></div><div class="meta"><h2></h2></div><p></p>';
-  a.querySelector('.stage').append(...parts); a.querySelector('h2').textContent = name; a.querySelector('p').textContent = use;
+  a.querySelector('.stage').append(...parts); a.querySelector('h2').textContent = name; a.querySelector(':scope > p').textContent = use;
   document.getElementById('grid').append(a); return a.querySelector('.stage');
 };
 const name = ui.field({ label: 'Player name', hint: '3 letters or more', max: 16, check: (v) => (v.trim().length < 3 ? 'Too short. Use 3 letters or more.' : '') });

@@ -49,3 +49,6 @@ article h2{margin:0;font-size:14px;overflow-wrap:anywhere}footer a{display:inlin
 .stage>small,.x-hint{padding:0 10px}
 .x-tipbox{background:#fff;color:#10131a;border-radius:8px;padding:5px 10px;font-size:12px}
 .x-mm{display:none}.x-mm.is-open{display:block}.x-mm>div{position:fixed;inset:0;z-index:50;background:#000b;display:flex;align-items:center;justify-content:center}.x-mm [role=dialog]{background:#141821;border-radius:14px;padding:18px;max-width:260px;color:#E9EBF1}
+
+/* dark scrollbars and form parts on computers */
+:root{color-scheme:dark}
