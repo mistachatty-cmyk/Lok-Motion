@@ -1689,7 +1689,7 @@ function refreshText(t){
   });
   if($('#drawer').classList.contains('on')&&CUR&&CUR.txt){
     if(CUR.eng==='css'||CUR.eng==='gl'){
-      const box=$('#dstage').querySelector('div[style*="display:contents"]');
+      const box=$('#dstage')?.querySelector('div[style*="display:contents"]');
       if(box){
         const cs=CUR.js;
         if(cs.includes('chars(')){
