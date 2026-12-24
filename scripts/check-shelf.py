@@ -17,7 +17,7 @@ with sync_playwright() as p:
     cards = g.locator("article")
     for i in range(cards.count()):
         c = cards.nth(i); c.scroll_into_view_if_needed(); g.wait_for_timeout(700)
-        s = c.locator(".stage"); name = c.locator("h3").inner_text()
+        s = c.locator(".stage"); name = c.locator(".meta h3").inner_text()
         if s.get_attribute("data-state") == "error": bad.append("example: " + name)
         if len(sys.argv) > 1: s.screenshot(path=f"{sys.argv[1]}/{i:02d}.png")
     total = cards.count(); wide = g.evaluate("document.documentElement.scrollWidth")

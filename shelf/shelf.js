@@ -1,13 +1,17 @@
 import { EXAMPLES } from './examples.js';
 import { MORE } from './more.js';
+import { MORE2 } from './more2.js';
 import { RECIPES } from './recipes.js';
-Object.assign(EXAMPLES, MORE);
+Object.assign(EXAMPLES, MORE, MORE2);
 const base = new URL('../', import.meta.url);
 const { items } = await (await fetch(new URL('shelf/registry.json', base))).json();
 const KINDS = { all: 'All', text: 'Text', motion: 'Motion', shaders: 'Backgrounds and shaders', '3d': '3D and depth', drawing: 'Drawing', data: 'Data', controls: 'Controls', particles: 'Particles and physics', sound: 'Sound', media: 'Media and share', tools: 'Colour and tools' };
 const $ = (s) => document.querySelector(s);
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const running = new Map();
+const lib = (id) => import(new URL(items.find((i) => i.id === id).file, base));
+const styled = new Set();
+const style = (href) => new Promise((done) => { if (!href || styled.has(href)) return done(); styled.add(href); const l = Object.assign(document.createElement('link'), { rel: 'stylesheet', href: new URL(href, base).href, onload: done, onerror: done }); document.head.prepend(l); });
 const stop = (stage) => { running.get(stage)?.forEach((f) => { try { f(); } catch (e) { console.warn(e); } }); running.delete(stage); stage.replaceChildren(); stage.removeAttribute('style'); };
 
 async function start(stage, item) {
@@ -15,10 +19,11 @@ async function start(stage, item) {
   const offs = []; running.set(stage, offs);
   try {
     const need = item.libs ? item.libs.map((id) => items.find((i) => i.id === id).file) : [item.file];
+    await style(item.css);
     const mods = await Promise.all(need.map((f) => import(new URL(f, base))));
     if (running.get(stage) !== offs) return;
     const off = (f) => offs.push(f);
-    if (item.libs) await item.run(stage, mods, off); else await EXAMPLES[item.id](stage, mods[0], off);
+    if (item.libs) await item.run(stage, mods, off); else await EXAMPLES[item.id](stage, mods[0], off, lib);
     if (running.get(stage) !== offs) offs.forEach((f) => f()); else stage.dataset.state = 'ok';
   } catch (e) { console.error(item.id, e); stage.dataset.state = 'error'; stage.textContent = 'This example could not run on this device.'; }
 }
@@ -38,7 +43,8 @@ function paint() {
     const stage = card.querySelector('.stage'); stage.item = i;
     card.querySelector('button').onclick = (e) => navigator.clipboard.writeText(code).then(() => { e.target.textContent = 'Copied'; setTimeout(() => (e.target.textContent = 'Copy import'), 1200); });
     grid.append(card);
-    if (!EXAMPLES[i.id]) stage.textContent = 'Stored here. Example still to make.';
+    if (i.broken) stage.textContent = i.broken;
+    else if (!EXAMPLES[i.id]) stage.textContent = 'Stored here. Example still to make.';
     else if (still) { stage.innerHTML = '<button type="button">Play example</button>'; stage.firstChild.onclick = () => { stage.replaceChildren(); start(stage, i); }; }
     else watch.observe(stage);
   }

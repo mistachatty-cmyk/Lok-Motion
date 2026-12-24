@@ -15,7 +15,7 @@ The Shelf runs other people's work. Thank you to every author below. Licence tex
 | @formkit/auto-animate | Justin Schroeder | MIT | https://github.com/formkit/auto-animate |
 | lenis | darkroom.engineering | MIT | https://github.com/darkroomengineering/lenis |
 | @barba/core | Luigi De Rosa, Thierry Michel, Xavier Foucrier | MIT | https://github.com/barbajs/barba |
-| @paper-design/shaders | Paper Design | Apache-2.0 |  |
+| @paper-design/shaders | Paper Design | Apache-2.0 | npm: @paper-design/shaders |
 | ogl | Nathan Gordon | Unlicense | https://gordonnl@github.com/oframe/ogl |
 | vgpu | Matias Gonzalez | MIT | https://github.com/vercel-labs/vgpu |
 | typegpu | Software Mansion | MIT | https://github.com/software-mansion/TypeGPU |
@@ -87,25 +87,62 @@ The Shelf runs other people's work. Thank you to every author below. Licence tex
 | earcut | Volodymyr Agafonkin | ISC | https://github.com/mapbox/earcut |
 | pts | William Ngan | Apache-2.0 | https://github.com/williamngan/pts |
 | yoga-layout | Meta Open Source | MIT | https://github.com/facebook/yoga |
+| three-addons | mrdoob | MIT | https://github.com/mrdoob/three.js |
+| camera-controls | Yomotsu | MIT | https://github.com/yomotsu/camera-controls |
+| meshline | Jaume Sanchez | MIT | https://github.com/pmndrs/meshline#readme |
+| maath | the maath authors | MIT | npm: maath |
+| three-mesh-bvh | Garrett Johnson | MIT | https://github.com/gkjohnson/three-mesh-bvh |
+| @sparkjsdev/spark | the @sparkjsdev/spark authors | MIT | https://github.com/sparkjsdev/spark |
+| globe.gl | Vasco Asturiano | MIT | https://github.com/vasturiano/globe.gl |
+| 3d-force-graph | Vasco Asturiano | MIT | https://github.com/vasturiano/3d-force-graph |
+| @tweenjs/tween.js | tween.js contributors | MIT | https://github.com/tweenjs/tween.js |
+| mo-js | LegoMushroom | MIT | https://github.com/legomushroom/mojs |
+| wobble | Adam Miskiewicz | MIT | https://github.com/skevy/wobble |
+| shifty | Jeremy Kahn | MIT | https://github.com/jeremyckahn/shifty |
+| scrollama | Russell Goldenberg | MIT | https://github.com/russellgoldenberg/scrollama |
+| keen-slider | Eric Beyer | MIT | https://github.com/rcbyr/keen-slider |
+| @splidejs/splide | Naotoshi Fujita | MIT | https://github.com/Splidejs/splide |
+| medium-zoom | Francois Chalifour | MIT | https://github.com/francoischalifour/medium-zoom |
+| @panzoom/panzoom | Timmy Willison | MIT | https://github.com/timmywil/panzoom |
+| interactjs | the interactjs authors | MIT | https://github.com/taye/interact.js |
+| muuri | Niklas Rämö | MIT | https://github.com/haltu/muuri |
+| split.js | Nathan Cahill | MIT | https://github.com/nathancahill/split |
+| driver.js | Kamran Ahmed | MIT | https://github.com/nilbuild/driver.js |
+| notyf | Carlos Roso | MIT | https://github.com/caroso1222/notyf |
+| sweetalert2 | Limon Monte | MIT | https://github.com/sweetalert2/sweetalert2 |
+| a11y-dialog | Kitty Giraudel | MIT | https://github.com/KittyGiraudel/a11y-dialog |
+| tom-select | Josh Schmidt | Apache-2.0 | https://github.com/orchidjs/tom-select |
+| flatpickr | Gregory | MIT | https://github.com/chmln/flatpickr |
+| imask | Alexey Kryazhev | MIT | https://github.com/uNmAnNeR/imaskjs |
+| focus-trap | David Clark | MIT | https://github.com/focus-trap/focus-trap |
+| vis-network | the vis-network authors | (Apache-2.0 OR MIT) | https://github.com/visjs/vis-network |
+| frappe-charts | Prateeksha Singh | MIT | https://github.com/frappe/charts |
+| mermaid | the mermaid authors | MIT | https://github.com/mermaid-js/mermaid |
+| katex | the katex authors | MIT | https://github.com/KaTeX/KaTeX |
+| marked | Christopher Jeffrey | MIT | https://github.com/markedjs/marked |
+| dompurify | Dr.-Ing. Mario Heiderich, Cure53 | (MPL-2.0 OR Apache-2.0) | https://github.com/cure53/DOMPurify |
+| prismjs | Lea Verou | MIT | https://github.com/PrismJS/prism |
+| rbush | Volodymyr Agafonkin | MIT | https://github.com/mourner/rbush |
+| seedrandom | David Bau | MIT | https://github.com/davidbau/seedrandom |
+| fuse.js | Kiro Risk | Apache-2.0 | https://github.com/krisk/Fuse |
+| nipplejs | Yoann Moinet | MIT | https://github.com/yoannmoinet/nipplejs |
+| tinykeys | Jamie Kyle | MIT | https://github.com/jamiebuilds/tinykeys |
+| zzfx | Frank Force | MIT | https://github.com/KilledByAPixel/ZzFX |
+| fast-average-color | Denis Seleznev | MIT | https://github.com/fast-average-color/fast-average-color |
+| colorthief | Lokesh Dhakar | MIT | https://github.com/lokesh/color-thief |
+| gifenc | Matt DesLauriers | MIT | https://github.com/mattdesl/gifenc |
+| stats.js | mrdoob | MIT | https://github.com/mrdoob/stats.js |
 
 ## Linked, not copied
 
 - [GSAP](https://gsap.com): GSAP standard no-charge licence
-- [React Bits](https://github.com/DavidHDev/react-bits): MIT with Commons Clause
 - [Magic UI](https://magicui.design): Open source, confirm in repo
-- [Aceternity UI](https://ui.aceternity.com): Free parts only; Pro is paid
 - [Motion Primitives](https://motion-primitives.com): Open source, confirm in repo
 - [Cult UI](https://www.cult-ui.com): Open source, confirm in repo
 - [Animata](https://animata.design): Open source, confirm in repo
 - [Kibo UI](https://www.kibo-ui.com): MIT
-- [21st.dev](https://21st.dev): Differs per component
 - [react-three-fiber and drei](https://github.com/pmndrs/react-three-fiber): MIT
 - [Radix primitives](https://github.com/radix-ui/primitives): MIT
 - [Excalidraw](https://github.com/excalidraw/excalidraw): MIT
 - [Motion Canvas](https://github.com/motion-canvas/motion-canvas): MIT
 - [WebGL Fluid Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation): MIT
-- [LYGIA](https://github.com/patriciogonzalezvivo/lygia): Prosperity / Patron
-- [tldraw](https://github.com/tldraw/tldraw): Own licence
-- [p5.js](https://p5js.org): LGPL-2.1
-- [ScrollReveal](https://github.com/jlmakes/scrollreveal): GPL-3.0
-- [Typed.js](https://github.com/mattboldt/typed.js): GPL-3.0

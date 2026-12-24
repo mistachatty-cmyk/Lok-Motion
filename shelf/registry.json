@@ -14,7 +14,8 @@
    "home": "https://github.com/lukePeavey/SplitType#readme",
    "needs": "",
    "author": "Luke Peavey",
-   "source": "https://github.com/lukePeavey/SplitType"
+   "source": "https://github.com/lukePeavey/SplitType",
+   "basis": "declared"
   },
   {
    "id": "splitting",
@@ -29,7 +30,8 @@
    "home": "https://splitting.js.org",
    "needs": "",
    "author": "Stephen Shaw",
-   "source": "https://github.com/shshaw/splitting"
+   "source": "https://github.com/shshaw/splitting",
+   "basis": "licence file"
   },
   {
    "id": "countup.js",
@@ -44,7 +46,8 @@
    "home": "https://github.com/inorganik/countUp.js",
    "needs": "",
    "author": "Jamie Perkins",
-   "source": "https://github.com/inorganik/countUp.js"
+   "source": "https://github.com/inorganik/countUp.js",
+   "basis": "licence file"
   },
   {
    "id": "rough-notation",
@@ -59,7 +62,8 @@
    "home": "https://github.com/pshihn/rough-notation#readme",
    "needs": "",
    "author": "Preet Shihn",
-   "source": "https://github.com/pshihn/rough-notation"
+   "source": "https://github.com/pshihn/rough-notation",
+   "basis": "licence file"
   },
   {
    "id": "motion",
@@ -74,7 +78,8 @@
    "home": "https://github.com/motiondivision/motion",
    "needs": "",
    "author": "Matt Perry",
-   "source": "https://github.com/motiondivision/motion"
+   "source": "https://github.com/motiondivision/motion",
+   "basis": "licence file"
   },
   {
    "id": "animejs",
@@ -89,7 +94,8 @@
    "home": "https://animejs.com",
    "needs": "",
    "author": "Julian Garnier",
-   "source": "https://github.com/juliangarnier/anime"
+   "source": "https://github.com/juliangarnier/anime",
+   "basis": "licence file"
   },
   {
    "id": "popmotion",
@@ -104,7 +110,8 @@
    "home": "https://popmotion.io",
    "needs": "",
    "author": "Matt Perry",
-   "source": "https://github.com/Popmotion/popmotion/tree/master/packages/popmotion"
+   "source": "https://github.com/Popmotion/popmotion/tree/master/packages/popmotion",
+   "basis": "licence file"
   },
   {
    "id": "flubber",
@@ -119,7 +126,8 @@
    "home": "https://github.com/veltman/flubber#readme",
    "needs": "",
    "author": "Noah Veltman",
-   "source": "https://github.com/veltman/flubber"
+   "source": "https://github.com/veltman/flubber",
+   "basis": "licence file"
   },
   {
    "id": "formkit-auto-animate",
@@ -134,7 +142,8 @@
    "home": "https://github.com/formkit/auto-animate",
    "needs": "",
    "author": "Justin Schroeder",
-   "source": "https://github.com/formkit/auto-animate"
+   "source": "https://github.com/formkit/auto-animate",
+   "basis": "licence file"
   },
   {
    "id": "lenis",
@@ -149,7 +158,8 @@
    "home": "https://github.com/darkroomengineering/lenis",
    "needs": "",
    "author": "darkroom.engineering",
-   "source": "https://github.com/darkroomengineering/lenis"
+   "source": "https://github.com/darkroomengineering/lenis",
+   "basis": "licence file"
   },
   {
    "id": "barba-core",
@@ -164,7 +174,8 @@
    "home": "https://github.com/barbajs/barba#readme",
    "needs": "needs a multi page site",
    "author": "Luigi De Rosa, Thierry Michel, Xavier Foucrier",
-   "source": "https://github.com/barbajs/barba"
+   "source": "https://github.com/barbajs/barba",
+   "basis": "licence file"
   },
   {
    "id": "paper-design-shaders",
@@ -179,7 +190,8 @@
    "home": "",
    "needs": "",
    "author": "Paper Design",
-   "source": ""
+   "source": "",
+   "basis": "licence file"
   },
   {
    "id": "ogl",
@@ -194,7 +206,8 @@
    "home": "https://github.com/oframe/ogl#readme",
    "needs": "",
    "author": "Nathan Gordon",
-   "source": "https://gordonnl@github.com/oframe/ogl"
+   "source": "https://gordonnl@github.com/oframe/ogl",
+   "basis": "declared"
   },
   {
    "id": "vgpu",
@@ -209,7 +222,8 @@
    "home": "https://vgpu.sh",
    "needs": "needs WebGPU",
    "author": "Matias Gonzalez",
-   "source": "https://github.com/vercel-labs/vgpu"
+   "source": "https://github.com/vercel-labs/vgpu",
+   "basis": "licence file"
   },
   {
    "id": "typegpu",
@@ -224,7 +238,8 @@
    "home": "https://typegpu.com",
    "needs": "needs WebGPU",
    "author": "Software Mansion",
-   "source": "https://github.com/software-mansion/TypeGPU"
+   "source": "https://github.com/software-mansion/TypeGPU",
+   "basis": "licence file"
   },
   {
    "id": "regl",
@@ -239,7 +254,8 @@
    "home": "https://regl-project.github.io/regl",
    "needs": "",
    "author": "Mikola Lysenko",
-   "source": "https://github.com/regl-project/regl"
+   "source": "https://github.com/regl-project/regl",
+   "basis": "licence file"
   },
   {
    "id": "twgl.js",
@@ -254,7 +270,8 @@
    "home": "https://github.com/greggman/twgl.js",
    "needs": "",
    "author": "Greggman",
-   "source": "https://github.com/greggman/twgl.js"
+   "source": "https://github.com/greggman/twgl.js",
+   "basis": "licence file"
   },
   {
    "id": "curtainsjs",
@@ -269,7 +286,8 @@
    "home": "https://github.com/martinlaxenaire/curtainsjs",
    "needs": "",
    "author": "Martin Laxenaire",
-   "source": "https://github.com/martinlaxenaire/curtainsjs"
+   "source": "https://github.com/martinlaxenaire/curtainsjs",
+   "basis": "licence file"
   },
   {
    "id": "postprocessing",
@@ -283,8 +301,9 @@
    "file": "vendor/postprocessing/index.js",
    "home": "https://github.com/pmndrs/postprocessing",
    "needs": "",
-   "author": "Raoul van Rüschen",
-   "source": "https://github.com/pmndrs/postprocessing"
+   "author": "Raoul van R\u00fcschen",
+   "source": "https://github.com/pmndrs/postprocessing",
+   "basis": "licence file"
   },
   {
    "id": "three",
@@ -299,7 +318,8 @@
    "home": "https://threejs.org/",
    "needs": "",
    "author": "mrdoob",
-   "source": "https://github.com/mrdoob/three.js"
+   "source": "https://github.com/mrdoob/three.js",
+   "basis": "licence file"
   },
   {
    "id": "zdog",
@@ -314,7 +334,8 @@
    "home": "https://zzz.dog",
    "needs": "",
    "author": "David DeSandro",
-   "source": "https://github.com/metafizzy/zdog"
+   "source": "https://github.com/metafizzy/zdog",
+   "basis": "declared"
   },
   {
    "id": "google-model-viewer",
@@ -329,7 +350,8 @@
    "home": "https://github.com/google/model-viewer#readme",
    "needs": "needs a .glb model",
    "author": "Jordan Santell",
-   "source": "https://github.com/google/model-viewer"
+   "source": "https://github.com/google/model-viewer",
+   "basis": "licence file"
   },
   {
    "id": "atropos",
@@ -344,7 +366,8 @@
    "home": "https://atroposjs.com",
    "needs": "",
    "author": "Vladimir Kharlampidi",
-   "source": "https://github.com/nolimits4web/atropos"
+   "source": "https://github.com/nolimits4web/atropos",
+   "basis": "licence file"
   },
   {
    "id": "vanilla-tilt",
@@ -358,8 +381,9 @@
    "file": "vendor/vanilla-tilt/index.js",
    "home": "https://github.com/micku7zu/vanilla-tilt.js#readme",
    "needs": "",
-   "author": "Sergiu Șandor",
-   "source": "https://github.com/micku7zu/vanilla-tilt.js"
+   "author": "Sergiu \u0218andor",
+   "source": "https://github.com/micku7zu/vanilla-tilt.js",
+   "basis": "licence file"
   },
   {
    "id": "roughjs",
@@ -374,7 +398,8 @@
    "home": "https://roughjs.com",
    "needs": "",
    "author": "Preet Shihn",
-   "source": "https://github.com/pshihn/rough"
+   "source": "https://github.com/pshihn/rough",
+   "basis": "licence file"
   },
   {
    "id": "perfect-freehand",
@@ -389,7 +414,8 @@
    "home": "https://github.com/steveruizok/perfect-freehand",
    "needs": "",
    "author": "Steve Ruiz",
-   "source": "https://github.com/steveruizok/perfect-freehand"
+   "source": "https://github.com/steveruizok/perfect-freehand",
+   "basis": "licence file"
   },
   {
    "id": "paper",
@@ -403,8 +429,9 @@
    "file": "vendor/paper/index.js",
    "home": "http://paperjs.org",
    "needs": "",
-   "author": "Jürg Lehni",
-   "source": "https://github.com/paperjs/paper.js"
+   "author": "J\u00fcrg Lehni",
+   "source": "https://github.com/paperjs/paper.js",
+   "basis": "licence file"
   },
   {
    "id": "two.js",
@@ -419,7 +446,8 @@
    "home": "https://two.js.org/",
    "needs": "",
    "author": "jonobr1",
-   "source": "https://github.com/jonobr1/two.js"
+   "source": "https://github.com/jonobr1/two.js",
+   "basis": "licence file"
   },
   {
    "id": "konva",
@@ -434,7 +462,8 @@
    "home": "https://konvajs.org/",
    "needs": "",
    "author": "Anton Lavrenov",
-   "source": "https://github.com/konvajs/konva"
+   "source": "https://github.com/konvajs/konva",
+   "basis": "licence file"
   },
   {
    "id": "fabric",
@@ -449,7 +478,8 @@
    "home": "http://fabricjs.com/",
    "needs": "",
    "author": "Juriy Zaytsev",
-   "source": "https://github.com/fabricjs/fabric.js"
+   "source": "https://github.com/fabricjs/fabric.js",
+   "basis": "licence file"
   },
   {
    "id": "pixi.js",
@@ -464,7 +494,8 @@
    "home": "http://pixijs.com/",
    "needs": "",
    "author": "PixiJS Team",
-   "source": "https://github.com/pixijs/pixijs"
+   "source": "https://github.com/pixijs/pixijs",
+   "basis": "licence file"
   },
   {
    "id": "hanzi-writer",
@@ -479,7 +510,8 @@
    "home": "https://github.com/chanind/hanzi-writer",
    "needs": "character data loads from its CDN",
    "author": "David Chanin",
-   "source": "https://github.com/chanind/hanzi-writer"
+   "source": "https://github.com/chanind/hanzi-writer",
+   "basis": "licence file"
   },
   {
    "id": "d3",
@@ -494,7 +526,8 @@
    "home": "https://d3js.org",
    "needs": "",
    "author": "Mike Bostock",
-   "source": "https://github.com/d3/d3"
+   "source": "https://github.com/d3/d3",
+   "basis": "licence file"
   },
   {
    "id": "chart.js",
@@ -509,7 +542,8 @@
    "home": "https://www.chartjs.org",
    "needs": "",
    "author": "Chart.js Contributors",
-   "source": "https://github.com/chartjs/Chart.js"
+   "source": "https://github.com/chartjs/Chart.js",
+   "basis": "licence file"
   },
   {
    "id": "antv-g2",
@@ -524,7 +558,8 @@
    "home": "https://github.com/antvis/g2",
    "needs": "",
    "author": "AntV",
-   "source": "https://github.com/antvis/g2"
+   "source": "https://github.com/antvis/g2",
+   "basis": "licence file"
   },
   {
    "id": "embla-carousel",
@@ -539,7 +574,8 @@
    "home": "https://www.embla-carousel.com",
    "needs": "",
    "author": "David Jerleke",
-   "source": "https://github.com/davidjerleke/embla-carousel"
+   "source": "https://github.com/davidjerleke/embla-carousel",
+   "basis": "declared"
   },
   {
    "id": "swiper",
@@ -554,7 +590,8 @@
    "home": "https://swiperjs.com",
    "needs": "",
    "author": "Vladimir Kharlampidi",
-   "source": "https://github.com/nolimits4web/Swiper"
+   "source": "https://github.com/nolimits4web/Swiper",
+   "basis": "licence file"
   },
   {
    "id": "sortablejs",
@@ -569,7 +606,8 @@
    "home": "https://github.com/SortableJS/Sortable",
    "needs": "",
    "author": "Konstantin Lebedev",
-   "source": "https://github.com/SortableJS/Sortable"
+   "source": "https://github.com/SortableJS/Sortable",
+   "basis": "licence file"
   },
   {
    "id": "nouislider",
@@ -583,8 +621,9 @@
    "file": "vendor/nouislider/index.js",
    "home": "https://github.com/leongersen/noUiSlider",
    "needs": "",
-   "author": "Léon Gersen",
-   "source": "https://github.com/leongersen/noUiSlider"
+   "author": "L\u00e9on Gersen",
+   "source": "https://github.com/leongersen/noUiSlider",
+   "basis": "licence file"
   },
   {
    "id": "floating-ui-dom",
@@ -599,7 +638,8 @@
    "home": "https://floating-ui.com",
    "needs": "",
    "author": "atomiks",
-   "source": "https://github.com/floating-ui/floating-ui"
+   "source": "https://github.com/floating-ui/floating-ui",
+   "basis": "licence file"
   },
   {
    "id": "canvas-confetti",
@@ -614,7 +654,8 @@
    "home": "https://github.com/catdad/canvas-confetti#readme",
    "needs": "",
    "author": "Kiril Vatev",
-   "source": "https://github.com/catdad/canvas-confetti"
+   "source": "https://github.com/catdad/canvas-confetti",
+   "basis": "licence file"
   },
   {
    "id": "matter-js",
@@ -629,7 +670,8 @@
    "home": "http://brm.io/matter-js/",
    "needs": "",
    "author": "Liam Brummitt",
-   "source": "https://github.com/liabru/matter-js"
+   "source": "https://github.com/liabru/matter-js",
+   "basis": "licence file"
   },
   {
    "id": "tsparticles-engine",
@@ -644,7 +686,8 @@
    "home": "https://particles.js.org",
    "needs": "",
    "author": "Matteo Bruni",
-   "source": "https://github.com/tsparticles/tsparticles"
+   "source": "https://github.com/tsparticles/tsparticles",
+   "basis": "licence file"
   },
   {
    "id": "simplex-noise",
@@ -659,7 +702,8 @@
    "home": "https://github.com/jwagner/simplex-noise.js",
    "needs": "",
    "author": "Jonas Wagner",
-   "source": "https://github.com/jwagner/simplex-noise.js"
+   "source": "https://github.com/jwagner/simplex-noise.js",
+   "basis": "licence file"
   },
   {
    "id": "tone",
@@ -674,7 +718,8 @@
    "home": "https://github.com/Tonejs/Tone.js",
    "needs": "",
    "author": "Yotam Mann",
-   "source": "https://github.com/Tonejs/Tone.js"
+   "source": "https://github.com/Tonejs/Tone.js",
+   "basis": "licence file"
   },
   {
    "id": "howler",
@@ -689,7 +734,8 @@
    "home": "https://howlerjs.com",
    "needs": "",
    "author": "James Simpson",
-   "source": "https://github.com/goldfire/howler.js"
+   "source": "https://github.com/goldfire/howler.js",
+   "basis": "licence file"
   },
   {
    "id": "wavesurfer.js",
@@ -704,7 +750,8 @@
    "home": "https://wavesurfer.xyz",
    "needs": "",
    "author": "katspaugh",
-   "source": "https://github.com/katspaugh/wavesurfer.js"
+   "source": "https://github.com/katspaugh/wavesurfer.js",
+   "basis": "licence file"
   },
   {
    "id": "html-to-image",
@@ -719,7 +766,8 @@
    "home": "https://github.com/bubkoo/html-to-image#readme",
    "needs": "",
    "author": "bubkooo",
-   "source": "https://github.com/bubkoo/html-to-image"
+   "source": "https://github.com/bubkoo/html-to-image",
+   "basis": "licence file"
   },
   {
    "id": "qr-code-styling",
@@ -734,7 +782,8 @@
    "home": "https://qr-code-styling.com",
    "needs": "",
    "author": "Denys Kozak",
-   "source": "https://github.com/kozakdenys/qr-code-styling"
+   "source": "https://github.com/kozakdenys/qr-code-styling",
+   "basis": "licence file"
   },
   {
    "id": "lottiefiles-dotlottie-web",
@@ -749,7 +798,8 @@
    "home": "https://docs.lottiefiles.com/en/runtimes/distributions/js?utm_source=npm&utm_medium=package",
    "needs": "needs a .lottie file and its wasm",
    "author": "LottieFiles",
-   "source": "https://github.com/LottieFiles/dotlottie-web"
+   "source": "https://github.com/LottieFiles/dotlottie-web",
+   "basis": "licence file"
   },
   {
    "id": "rive-app-canvas",
@@ -764,7 +814,8 @@
    "home": "https://rive.app",
    "needs": "needs a .riv file and its wasm",
    "author": "Rive",
-   "source": "https://github.com/rive-app/rive-wasm/tree/master/js"
+   "source": "https://github.com/rive-app/rive-wasm/tree/master/js",
+   "basis": "declared"
   },
   {
    "id": "theatre-core",
@@ -779,7 +830,8 @@
    "home": "https://github.com/AriaMinaei/theatre",
    "needs": "",
    "author": "TheaterJS Oy",
-   "source": "https://github.com/AriaMinaei/theatre"
+   "source": "https://github.com/AriaMinaei/theatre",
+   "basis": "licence file"
   },
   {
    "id": "mediapipe-tasks-vision",
@@ -794,7 +846,8 @@
    "home": "http://mediapipe.dev",
    "needs": "needs wasm and model files",
    "author": "Google (MediaPipe)",
-   "source": "http://mediapipe.dev"
+   "source": "http://mediapipe.dev",
+   "basis": "licence file"
   },
   {
    "id": "workbox-window",
@@ -809,7 +862,8 @@
    "home": "https://github.com/GoogleChrome/workbox",
    "needs": "needs a service worker",
    "author": "Google's Web DevRel Team and Google's Aurora Team",
-   "source": "https://github.com/googlechrome/workbox"
+   "source": "https://github.com/googlechrome/workbox",
+   "basis": "licence file"
   },
   {
    "id": "culori",
@@ -824,7 +878,8 @@
    "home": "https://github.com/Evercoder/culori",
    "needs": "",
    "author": "Dan Burzo",
-   "source": "https://github.com/Evercoder/culori"
+   "source": "https://github.com/Evercoder/culori",
+   "basis": "licence file"
   },
   {
    "id": "chroma-js",
@@ -839,7 +894,8 @@
    "home": "https://github.com/gka/chroma.js",
    "needs": "",
    "author": "Gregor Aisch",
-   "source": "https://github.com/gka/chroma.js"
+   "source": "https://github.com/gka/chroma.js",
+   "basis": "licence file"
   },
   {
    "id": "gsap",
@@ -857,9 +913,10 @@
    "kind": "text",
    "use": "React text, background and cursor effects",
    "license": "MIT with Commons Clause",
-   "host": "link",
+   "host": "hold",
    "home": "https://github.com/DavidHDev/react-bits",
-   "why": "Commons Clause bars selling the components, and they are React source"
+   "why": "Commons Clause bars selling the components, and they are React source",
+   "clears": "Commons Clause: use inside our own products only, never sell or republish the components."
   },
   {
    "id": "magic-ui",
@@ -877,9 +934,10 @@
    "kind": "motion",
    "use": "React hero effects",
    "license": "Free parts only; Pro is paid",
-   "host": "link",
+   "host": "hold",
    "home": "https://ui.aceternity.com",
-   "why": "Terms do not allow republishing"
+   "why": "Terms do not allow republishing",
+   "clears": "Written permission from the maker."
   },
   {
    "id": "motion-primitives",
@@ -927,9 +985,10 @@
    "kind": "controls",
    "use": "Community component directory",
    "license": "Differs per component",
-   "host": "link",
+   "host": "hold",
    "home": "https://21st.dev",
-   "why": "Check each component before copying"
+   "why": "Check each component before copying",
+   "clears": "Check each component's own licence."
   },
   {
    "id": "react-three-fiber-and-drei",
@@ -987,9 +1046,10 @@
    "kind": "shaders",
    "use": "Shader function reference",
    "license": "Prosperity / Patron",
-   "host": "link",
+   "host": "hold",
    "home": "https://github.com/patriciogonzalezvivo/lygia",
-   "why": "Licence limits reuse"
+   "why": "Prosperity / Patron licence: commercial use needs a paid licence.",
+   "clears": "Buy the patron licence, or use only parts with their own permissive note."
   },
   {
    "id": "tldraw",
@@ -997,9 +1057,10 @@
    "kind": "drawing",
    "use": "Infinite canvas",
    "license": "Own licence",
-   "host": "link",
+   "host": "hold",
    "home": "https://github.com/tldraw/tldraw",
-   "why": "Licence needs a key in production"
+   "why": "Licence needs a key in production",
+   "clears": "Get a licence key and agree their terms."
   },
   {
    "id": "p5js",
@@ -1007,9 +1068,10 @@
    "kind": "drawing",
    "use": "Creative coding",
    "license": "LGPL-2.1",
-   "host": "link",
+   "host": "hold",
    "home": "https://p5js.org",
-   "why": "Copyleft: use from CDN"
+   "why": "Copyleft: use from CDN",
+   "clears": "LGPL: decide whether loading it unchanged from a CDN is enough for us."
   },
   {
    "id": "scrollreveal",
@@ -1017,9 +1079,10 @@
    "kind": "motion",
    "use": "Reveal on scroll",
    "license": "GPL-3.0",
-   "host": "link",
+   "host": "hold",
    "home": "https://github.com/jlmakes/scrollreveal",
-   "why": "Copyleft, or buy a licence"
+   "why": "Copyleft, or buy a licence",
+   "clears": "GPL: buy their commercial licence."
   },
   {
    "id": "typedjs",
@@ -1027,9 +1090,10 @@
    "kind": "text",
    "use": "Typing effect",
    "license": "GPL-3.0",
-   "host": "link",
+   "host": "hold",
    "home": "https://github.com/mattboldt/typed.js",
-   "why": "Copyleft"
+   "why": "Copyleft",
+   "clears": "GPL-3.0 as recorded: recheck the current licence file."
   },
   {
    "id": "tsparticles-slim",
@@ -1044,7 +1108,8 @@
    "home": "https://particles.js.org",
    "needs": "needs the tsParticles engine",
    "author": "Matteo Bruni",
-   "source": "https://github.com/tsparticles/tsparticles"
+   "source": "https://github.com/tsparticles/tsparticles",
+   "basis": "licence file"
   },
   {
    "id": "planck",
@@ -1059,7 +1124,8 @@
    "home": "https://github.com/piqnt/planck.js",
    "needs": "",
    "author": "Ali Shakiba",
-   "source": "https://github.com/piqnt/planck.js"
+   "source": "https://github.com/piqnt/planck.js",
+   "basis": "licence file"
   },
   {
    "id": "cannon-es",
@@ -1074,7 +1140,8 @@
    "home": "https://github.com/schteppe/cannon.js",
    "needs": "",
    "author": "Stefan Hedman",
-   "source": "https://github.com/pmndrs/cannon-es"
+   "source": "https://github.com/pmndrs/cannon-es",
+   "basis": "licence file"
   },
   {
    "id": "use-gesture-vanilla",
@@ -1089,7 +1156,8 @@
    "home": "https://use-gesture.netlify.app",
    "needs": "",
    "author": "Paul Henschel",
-   "source": "https://github.com/pmndrs/use-gesture"
+   "source": "https://github.com/pmndrs/use-gesture",
+   "basis": "licence file"
   },
   {
    "id": "opentype.js",
@@ -1104,7 +1172,8 @@
    "home": "https://github.com/opentypejs/opentype.js",
    "needs": "needs a font file",
    "author": "Frederik De Bleser",
-   "source": "https://github.com/opentypejs/opentype.js"
+   "source": "https://github.com/opentypejs/opentype.js",
+   "basis": "licence file"
   },
   {
    "id": "chenglou-pretext",
@@ -1119,7 +1188,8 @@
    "home": "https://github.com/chenglou/pretext",
    "needs": "",
    "author": "the @chenglou/pretext authors",
-   "source": "https://github.com/chenglou/pretext"
+   "source": "https://github.com/chenglou/pretext",
+   "basis": "licence file"
   },
   {
    "id": "tweakpane",
@@ -1134,7 +1204,8 @@
    "home": "https://tweakpane.github.io/docs/",
    "needs": "",
    "author": "cocopon",
-   "source": "https://github.com/cocopon/tweakpane"
+   "source": "https://github.com/cocopon/tweakpane",
+   "basis": "declared"
   },
   {
    "id": "lil-gui",
@@ -1149,7 +1220,8 @@
    "home": "https://lil-gui.georgealways.com",
    "needs": "",
    "author": "George Michael Brower",
-   "source": "https://github.com/georgealways/lil-gui"
+   "source": "https://github.com/georgealways/lil-gui",
+   "basis": "licence file"
   },
   {
    "id": "uplot",
@@ -1164,7 +1236,8 @@
    "home": "https://github.com/leeoniya/uPlot#readme",
    "needs": "",
    "author": "Leon Sorokin",
-   "source": "https://github.com/leeoniya/uPlot"
+   "source": "https://github.com/leeoniya/uPlot",
+   "basis": "licence file"
   },
   {
    "id": "vivus",
@@ -1179,7 +1252,8 @@
    "home": "https://github.com/maxwellito/vivus",
    "needs": "",
    "author": "maxwellito",
-   "source": "https://github.com/maxwellito/vivus"
+   "source": "https://github.com/maxwellito/vivus",
+   "basis": "licence file"
   },
   {
    "id": "lottie-web",
@@ -1194,7 +1268,8 @@
    "home": "https://github.com/airbnb/lottie-web",
    "needs": "needs a Lottie JSON file",
    "author": "the lottie-web authors",
-   "source": "https://github.com/airbnb/lottie-web"
+   "source": "https://github.com/airbnb/lottie-web",
+   "basis": "licence file"
   },
   {
    "id": "zumer-snapdom",
@@ -1209,7 +1284,8 @@
    "home": "https://snapdom.dev/",
    "needs": "",
    "author": "Juan Martin Muda",
-   "source": "https://github.com/zumerlab/snapdom"
+   "source": "https://github.com/zumerlab/snapdom",
+   "basis": "licence file"
   },
   {
    "id": "svgdotjs-svg.js",
@@ -1224,7 +1300,8 @@
    "home": "https://svgjs.dev/",
    "needs": "",
    "author": "Wout Fierens",
-   "source": "https://github.com/svgdotjs/svg.js"
+   "source": "https://github.com/svgdotjs/svg.js",
+   "basis": "licence file"
   },
   {
    "id": "meyda",
@@ -1239,7 +1316,8 @@
    "home": "https://github.com/meyda/meyda",
    "needs": "",
    "author": "the meyda authors",
-   "source": "https://github.com/meyda/meyda"
+   "source": "https://github.com/meyda/meyda",
+   "basis": "licence file"
   },
   {
    "id": "tonejs-midi",
@@ -1254,7 +1332,8 @@
    "home": "https://tonejs.github.com/Midi/",
    "needs": "",
    "author": "Yotam Mann",
-   "source": "https://github.com/Tonejs/Midi"
+   "source": "https://github.com/Tonejs/Midi",
+   "basis": "licence file"
   },
   {
    "id": "delaunator",
@@ -1269,7 +1348,8 @@
    "home": "https://github.com/mapbox/delaunator",
    "needs": "",
    "author": "Vladimir Agafonkin",
-   "source": "https://github.com/mapbox/delaunator"
+   "source": "https://github.com/mapbox/delaunator",
+   "basis": "licence file"
   },
   {
    "id": "bezier-js",
@@ -1284,7 +1364,8 @@
    "home": "https://github.com/Pomax/bezierjs",
    "needs": "",
    "author": "Pomax",
-   "source": "https://github.com/Pomax/bezierjs"
+   "source": "https://github.com/Pomax/bezierjs",
+   "basis": "declared"
   },
   {
    "id": "gl-matrix",
@@ -1299,7 +1380,8 @@
    "home": "http://glmatrix.net",
    "needs": "",
    "author": "Brandon Jones",
-   "source": "https://github.com/toji/gl-matrix"
+   "source": "https://github.com/toji/gl-matrix",
+   "basis": "licence file"
   },
   {
    "id": "detect-collisions",
@@ -1314,7 +1396,8 @@
    "home": "https://jackie-aniki.github.io/check2d/",
    "needs": "",
    "author": "Jacek Pietal",
-   "source": "https://github.com/jackie-aniki/detect-collisions-became-check2d"
+   "source": "https://github.com/jackie-aniki/detect-collisions-became-check2d",
+   "basis": "declared"
   },
   {
    "id": "kaplay",
@@ -1329,7 +1412,8 @@
    "home": "https://kaplayjs.com/",
    "needs": "",
    "author": "the kaplay authors",
-   "source": "https://github.com/kaplayjs/kaplay"
+   "source": "https://github.com/kaplayjs/kaplay",
+   "basis": "licence file"
   },
   {
    "id": "littlejsengine",
@@ -1344,7 +1428,8 @@
    "home": "https://github.com/KilledByAPixel/LittleJS",
    "needs": "",
    "author": "Frank Force",
-   "source": "https://github.com/KilledByAPixel/LittleJS"
+   "source": "https://github.com/KilledByAPixel/LittleJS",
+   "basis": "licence file"
   },
   {
    "id": "number-flow",
@@ -1359,7 +1444,8 @@
    "home": "https://number-flow.barvian.me/vanilla",
    "needs": "",
    "author": "Maxwell Barvian",
-   "source": "https://github.com/barvian/number-flow"
+   "source": "https://github.com/barvian/number-flow",
+   "basis": "licence file"
   },
   {
    "id": "three.quarks",
@@ -1374,7 +1460,8 @@
    "home": "https://quarks.art",
    "needs": "needs three",
    "author": "Alchemist0823",
-   "source": "https://github.com/Alchemist0823/three.quarks"
+   "source": "https://github.com/Alchemist0823/three.quarks",
+   "basis": "licence file"
   },
   {
    "id": "troika-three-text",
@@ -1389,7 +1476,8 @@
    "home": "https://github.com/protectwise/troika",
    "needs": "needs a font file",
    "author": "Jason Johnston",
-   "source": "https://github.com/protectwise/troika"
+   "source": "https://github.com/protectwise/troika",
+   "basis": "licence file"
   },
   {
    "id": "earcut",
@@ -1404,7 +1492,8 @@
    "home": "https://github.com/mapbox/earcut",
    "needs": "",
    "author": "Volodymyr Agafonkin",
-   "source": "https://github.com/mapbox/earcut"
+   "source": "https://github.com/mapbox/earcut",
+   "basis": "licence file"
   },
   {
    "id": "pts",
@@ -1419,7 +1508,8 @@
    "home": "https://ptsjs.org",
    "needs": "",
    "author": "William Ngan",
-   "source": "https://github.com/williamngan/pts"
+   "source": "https://github.com/williamngan/pts",
+   "basis": "licence file"
   },
   {
    "id": "yoga-layout",
@@ -1434,7 +1524,843 @@
    "home": "https://yogalayout.dev/",
    "needs": "",
    "author": "Meta Open Source",
-   "source": "https://github.com/facebook/yoga"
+   "source": "https://github.com/facebook/yoga",
+   "basis": "declared"
+  },
+  {
+   "id": "three-addons",
+   "name": "three-addons",
+   "kind": "3d",
+   "use": "Orbit controls, sky, rounded boxes, glow and more for three.js",
+   "license": "MIT",
+   "version": "0.188.0",
+   "kb": 114,
+   "host": "vendored",
+   "file": "vendor/three-addons/index.js",
+   "home": "https://threejs.org/",
+   "needs": "needs three",
+   "author": "mrdoob",
+   "source": "https://github.com/mrdoob/three.js",
+   "basis": "licence file"
+  },
+  {
+   "id": "camera-controls",
+   "name": "camera-controls",
+   "kind": "3d",
+   "use": "Smooth camera moves for three.js",
+   "license": "MIT",
+   "version": "3.1.2",
+   "kb": 44,
+   "host": "vendored",
+   "file": "vendor/camera-controls/index.js",
+   "home": "https://github.com/yomotsu/camera-controls",
+   "needs": "needs three",
+   "author": "Yomotsu",
+   "source": "https://github.com/yomotsu/camera-controls",
+   "basis": "licence file"
+  },
+  {
+   "id": "meshline",
+   "name": "meshline",
+   "kind": "3d",
+   "use": "Thick glowing lines in three.js",
+   "license": "MIT",
+   "version": "3.3.1",
+   "kb": 13,
+   "host": "vendored",
+   "file": "vendor/meshline/index.js",
+   "home": "https://github.com/pmndrs/meshline#readme",
+   "needs": "needs three",
+   "author": "Jaume Sanchez",
+   "source": "https://github.com/pmndrs/meshline#readme",
+   "basis": "licence file"
+  },
+  {
+   "id": "maath",
+   "name": "maath",
+   "kind": "3d",
+   "use": "Easing and random point clouds for 3D",
+   "license": "MIT",
+   "version": "0.10.8",
+   "kb": 15,
+   "host": "vendored",
+   "file": "vendor/maath/index.js",
+   "home": "",
+   "needs": "needs three",
+   "author": "the maath authors",
+   "basis": "declared"
+  },
+  {
+   "id": "three-mesh-bvh",
+   "name": "three-mesh-bvh",
+   "kind": "3d",
+   "use": "Very fast ray hits on detailed models",
+   "license": "MIT",
+   "version": "0.10.1",
+   "kb": 95,
+   "host": "vendored",
+   "file": "vendor/three-mesh-bvh/index.js",
+   "home": "https://github.com/gkjohnson/three-mesh-bvh#readme",
+   "needs": "needs three",
+   "author": "Garrett Johnson",
+   "source": "https://github.com/gkjohnson/three-mesh-bvh",
+   "basis": "licence file"
+  },
+  {
+   "id": "sparkjsdev-spark",
+   "name": "@sparkjsdev/spark",
+   "kind": "3d",
+   "use": "Gaussian splats in three.js",
+   "license": "MIT",
+   "version": "2.4.0",
+   "kb": 2741,
+   "host": "vendored",
+   "file": "vendor/sparkjsdev-spark/index.js",
+   "home": "https://sparkjs.dev/",
+   "needs": "needs three and a splat file",
+   "author": "the @sparkjsdev/spark authors",
+   "source": "https://github.com/sparkjsdev/spark",
+   "basis": "licence file"
+  },
+  {
+   "id": "globe.gl",
+   "name": "globe.gl",
+   "kind": "data",
+   "use": "A spinning 3D data globe",
+   "license": "MIT",
+   "version": "2.46.2",
+   "kb": 2055,
+   "host": "vendored",
+   "file": "vendor/globe.gl/index.js",
+   "home": "https://github.com/vasturiano/globe.gl",
+   "needs": "",
+   "author": "Vasco Asturiano",
+   "source": "https://github.com/vasturiano/globe.gl",
+   "basis": "licence file"
+  },
+  {
+   "id": "3d-force-graph",
+   "name": "3d-force-graph",
+   "kind": "data",
+   "use": "A 3D network graph",
+   "license": "MIT",
+   "version": "1.81.9",
+   "kb": 1659,
+   "host": "vendored",
+   "file": "vendor/3d-force-graph/index.js",
+   "home": "https://github.com/vasturiano/3d-force-graph",
+   "needs": "",
+   "author": "Vasco Asturiano",
+   "source": "https://github.com/vasturiano/3d-force-graph",
+   "basis": "licence file"
+  },
+  {
+   "id": "tweenjs-tween.js",
+   "name": "@tweenjs/tween.js",
+   "kind": "motion",
+   "use": "The classic small tween engine",
+   "license": "MIT",
+   "version": "25.0.0",
+   "kb": 13,
+   "host": "vendored",
+   "file": "vendor/tweenjs-tween.js/index.js",
+   "home": "https://github.com/tweenjs/tween.js",
+   "needs": "",
+   "author": "tween.js contributors",
+   "source": "https://github.com/tweenjs/tween.js",
+   "basis": "licence file"
+  },
+  {
+   "id": "mo-js",
+   "name": "mo-js",
+   "kind": "motion",
+   "use": "Burst and shape effects for taps and wins",
+   "license": "MIT",
+   "version": "0.288.2",
+   "kb": 133,
+   "host": "vendored",
+   "file": "vendor/mo-js/index.js",
+   "home": "https://github.com/legomushroom/mojs",
+   "needs": "",
+   "author": "LegoMushroom",
+   "source": "https://github.com/legomushroom/mojs",
+   "basis": "declared",
+   "broken": "Stored. Our bundled copy fails to start; still to fix."
+  },
+  {
+   "id": "wobble",
+   "name": "wobble",
+   "kind": "motion",
+   "use": "Tiny spring physics",
+   "license": "MIT",
+   "version": "1.5.1",
+   "kb": 4,
+   "host": "vendored",
+   "file": "vendor/wobble/index.js",
+   "home": "https://github.com/skevy/wobble",
+   "needs": "",
+   "author": "Adam Miskiewicz",
+   "source": "https://github.com/skevy/wobble",
+   "basis": "licence file"
+  },
+  {
+   "id": "shifty",
+   "name": "shifty",
+   "kind": "motion",
+   "use": "Small tweening engine",
+   "license": "MIT",
+   "version": "3.0.6",
+   "kb": 16,
+   "host": "vendored",
+   "file": "vendor/shifty/index.js",
+   "home": "http://jeremyckahn.github.io/shifty/doc/",
+   "needs": "",
+   "author": "Jeremy Kahn",
+   "source": "https://github.com/jeremyckahn/shifty",
+   "basis": "declared"
+  },
+  {
+   "id": "scrollama",
+   "name": "scrollama",
+   "kind": "motion",
+   "use": "Scroll step events",
+   "license": "MIT",
+   "version": "3.2.0",
+   "kb": 6,
+   "host": "vendored",
+   "file": "vendor/scrollama/index.js",
+   "home": "https://github.com/russellgoldenberg/scrollama#readme",
+   "needs": "",
+   "author": "Russell Goldenberg",
+   "source": "https://github.com/russellgoldenberg/scrollama",
+   "basis": "licence file"
+  },
+  {
+   "css": "vendor/keen-slider/style.css",
+   "id": "keen-slider",
+   "name": "keen-slider",
+   "kind": "controls",
+   "use": "Touch slider with snapping",
+   "license": "MIT",
+   "version": "6.8.6",
+   "kb": 14,
+   "host": "vendored",
+   "file": "vendor/keen-slider/index.js",
+   "home": "https://keen-slider.io",
+   "needs": "",
+   "author": "Eric Beyer",
+   "source": "https://github.com/rcbyr/keen-slider",
+   "basis": "licence file"
+  },
+  {
+   "css": "vendor/splidejs-splide/style.css",
+   "id": "splidejs-splide",
+   "name": "@splidejs/splide",
+   "kind": "controls",
+   "use": "Accessible carousel",
+   "license": "MIT",
+   "version": "4.1.4",
+   "kb": 42,
+   "host": "vendored",
+   "file": "vendor/splidejs-splide/index.js",
+   "home": "https://splidejs.com/",
+   "needs": "",
+   "author": "Naotoshi Fujita",
+   "source": "https://github.com/Splidejs/splide",
+   "basis": "licence file"
+  },
+  {
+   "id": "medium-zoom",
+   "name": "medium-zoom",
+   "kind": "media",
+   "use": "Tap a picture to zoom",
+   "license": "MIT",
+   "version": "1.1.2",
+   "kb": 9,
+   "host": "vendored",
+   "file": "vendor/medium-zoom/index.js",
+   "home": "https://github.com/francoischalifour/medium-zoom",
+   "needs": "",
+   "author": "Francois Chalifour",
+   "source": "https://github.com/francoischalifour/medium-zoom",
+   "basis": "licence file"
+  },
+  {
+   "id": "panzoom-panzoom",
+   "name": "@panzoom/panzoom",
+   "kind": "controls",
+   "use": "Pinch and pan any element",
+   "license": "MIT",
+   "version": "4.6.2",
+   "kb": 10,
+   "host": "vendored",
+   "file": "vendor/panzoom-panzoom/index.js",
+   "home": "https://github.com/timmywil/panzoom",
+   "needs": "",
+   "author": "Timmy Willison",
+   "source": "https://github.com/timmywil/panzoom",
+   "basis": "declared"
+  },
+  {
+   "id": "interactjs",
+   "name": "interactjs",
+   "kind": "controls",
+   "use": "Drag, resize and snap",
+   "license": "MIT",
+   "version": "1.10.29",
+   "kb": 97,
+   "host": "vendored",
+   "file": "vendor/interactjs/index.js",
+   "home": "https://interactjs.io",
+   "needs": "",
+   "author": "the interactjs authors",
+   "source": "https://github.com/taye/interact.js",
+   "basis": "licence file"
+  },
+  {
+   "id": "muuri",
+   "name": "muuri",
+   "kind": "controls",
+   "use": "Draggable grid that reflows",
+   "license": "MIT",
+   "version": "0.9.5",
+   "kb": 83,
+   "host": "vendored",
+   "file": "vendor/muuri/index.js",
+   "home": "https://muuri.dev/",
+   "needs": "",
+   "author": "Niklas R\u00e4m\u00f6",
+   "source": "https://github.com/haltu/muuri",
+   "basis": "licence file"
+  },
+  {
+   "id": "split.js",
+   "name": "split.js",
+   "kind": "controls",
+   "use": "Resizable panes",
+   "license": "MIT",
+   "version": "1.6.5",
+   "kb": 6,
+   "host": "vendored",
+   "file": "vendor/split.js/index.js",
+   "home": "https://split.js.org/",
+   "needs": "",
+   "author": "Nathan Cahill",
+   "source": "https://github.com/nathancahill/split",
+   "basis": "licence file"
+  },
+  {
+   "css": "vendor/driver.js/style.css",
+   "id": "driver.js",
+   "name": "driver.js",
+   "kind": "controls",
+   "use": "Guided tours that spotlight parts of a page",
+   "license": "MIT",
+   "version": "1.14.0",
+   "kb": 46,
+   "host": "vendored",
+   "file": "vendor/driver.js/index.js",
+   "home": "https://driverjs.com",
+   "needs": "",
+   "author": "Kamran Ahmed",
+   "source": "https://github.com/nilbuild/driver.js",
+   "basis": "licence file"
+  },
+  {
+   "css": "vendor/notyf/style.css",
+   "id": "notyf",
+   "name": "notyf",
+   "kind": "controls",
+   "use": "Small toast messages",
+   "license": "MIT",
+   "version": "3.10.0",
+   "kb": 9,
+   "host": "vendored",
+   "file": "vendor/notyf/index.js",
+   "home": "https://github.com/caroso1222/notyf",
+   "needs": "",
+   "author": "Carlos Roso",
+   "source": "https://github.com/caroso1222/notyf",
+   "basis": "licence file"
+  },
+  {
+   "id": "sweetalert2",
+   "name": "sweetalert2",
+   "kind": "controls",
+   "use": "Good looking pop up dialogs",
+   "license": "MIT",
+   "version": "11.26.29",
+   "kb": 78,
+   "host": "vendored",
+   "file": "vendor/sweetalert2/index.js",
+   "home": "https://sweetalert2.github.io/",
+   "needs": "",
+   "author": "Limon Monte",
+   "source": "https://github.com/sweetalert2/sweetalert2",
+   "basis": "licence file"
+  },
+  {
+   "id": "a11y-dialog",
+   "name": "a11y-dialog",
+   "kind": "controls",
+   "use": "Accessible dialog behaviour",
+   "license": "MIT",
+   "version": "8.1.5",
+   "kb": 5,
+   "host": "vendored",
+   "file": "vendor/a11y-dialog/index.js",
+   "home": "https://a11y-dialog.netlify.app/",
+   "needs": "",
+   "author": "Kitty Giraudel",
+   "source": "https://github.com/KittyGiraudel/a11y-dialog",
+   "basis": "licence file"
+  },
+  {
+   "css": "vendor/tom-select/style.css",
+   "id": "tom-select",
+   "name": "tom-select",
+   "kind": "controls",
+   "use": "Searchable select with tags",
+   "license": "Apache-2.0",
+   "version": "2.7.0",
+   "kb": 55,
+   "host": "vendored",
+   "file": "vendor/tom-select/index.js",
+   "home": "https://tom-select.js.org",
+   "needs": "",
+   "author": "Josh Schmidt",
+   "source": "https://github.com/orchidjs/tom-select",
+   "basis": "licence file"
+  },
+  {
+   "css": "vendor/flatpickr/style.css",
+   "id": "flatpickr",
+   "name": "flatpickr",
+   "kind": "controls",
+   "use": "Date picker",
+   "license": "MIT",
+   "version": "4.6.13",
+   "kb": 50,
+   "host": "vendored",
+   "file": "vendor/flatpickr/index.js",
+   "home": "https://flatpickr.js.org",
+   "needs": "",
+   "author": "Gregory",
+   "source": "https://github.com/chmln/flatpickr",
+   "basis": "licence file"
+  },
+  {
+   "id": "imask",
+   "name": "imask",
+   "kind": "controls",
+   "use": "Input masks for phone, money and dates",
+   "license": "MIT",
+   "version": "7.6.1",
+   "kb": 58,
+   "host": "vendored",
+   "file": "vendor/imask/index.js",
+   "home": "https://imask.js.org/",
+   "needs": "",
+   "author": "Alexey Kryazhev",
+   "source": "https://github.com/uNmAnNeR/imaskjs",
+   "basis": "licence file"
+  },
+  {
+   "id": "focus-trap",
+   "name": "focus-trap",
+   "kind": "controls",
+   "use": "Keep keyboard focus inside a panel",
+   "license": "MIT",
+   "version": "8.2.6",
+   "kb": 21,
+   "host": "vendored",
+   "file": "vendor/focus-trap/index.js",
+   "home": "https://github.com/focus-trap/focus-trap#readme",
+   "needs": "",
+   "author": "David Clark",
+   "source": "https://github.com/focus-trap/focus-trap",
+   "basis": "licence file"
+  },
+  {
+   "id": "vis-network",
+   "name": "vis-network",
+   "kind": "data",
+   "use": "Interactive network diagrams",
+   "license": "(Apache-2.0 OR MIT)",
+   "version": "10.3.7",
+   "kb": 644,
+   "host": "vendored",
+   "file": "vendor/vis-network/index.js",
+   "home": "https://visjs.github.io/vis-network/",
+   "needs": "",
+   "author": "the vis-network authors",
+   "source": "https://github.com/visjs/vis-network",
+   "basis": "licence file"
+  },
+  {
+   "css": "vendor/frappe-charts/style.css",
+   "id": "frappe-charts",
+   "name": "frappe-charts",
+   "kind": "data",
+   "use": "Small clean charts",
+   "license": "MIT",
+   "version": "2.3.1",
+   "kb": 102,
+   "host": "vendored",
+   "file": "vendor/frappe-charts/index.js",
+   "home": "https://github.com/frappe/charts#readme",
+   "needs": "",
+   "author": "Prateeksha Singh",
+   "source": "https://github.com/frappe/charts",
+   "basis": "licence file"
+  },
+  {
+   "id": "mermaid",
+   "name": "mermaid",
+   "kind": "data",
+   "use": "Diagrams from plain text",
+   "license": "MIT",
+   "version": "13.0.0",
+   "kb": 2569,
+   "host": "vendored",
+   "file": "vendor/mermaid/index.js",
+   "home": "https://github.com/mermaid-js/mermaid",
+   "needs": "",
+   "author": "the mermaid authors",
+   "source": "https://github.com/mermaid-js/mermaid",
+   "basis": "licence file"
+  },
+  {
+   "css": "vendor/katex/style.css",
+   "id": "katex",
+   "name": "katex",
+   "kind": "text",
+   "use": "Maths written properly",
+   "license": "MIT",
+   "version": "0.19.1",
+   "kb": 263,
+   "host": "vendored",
+   "file": "vendor/katex/index.js",
+   "home": "https://katex.org",
+   "needs": "",
+   "author": "the katex authors",
+   "source": "https://github.com/KaTeX/KaTeX",
+   "basis": "licence file"
+  },
+  {
+   "id": "marked",
+   "name": "marked",
+   "kind": "text",
+   "use": "Markdown to HTML",
+   "license": "MIT",
+   "version": "18.4.4",
+   "kb": 65,
+   "host": "vendored",
+   "file": "vendor/marked/index.js",
+   "home": "https://marked.js.org",
+   "needs": "",
+   "author": "Christopher Jeffrey",
+   "source": "https://github.com/markedjs/marked",
+   "basis": "licence file"
+  },
+  {
+   "id": "dompurify",
+   "name": "dompurify",
+   "kind": "tools",
+   "use": "Make untrusted HTML safe",
+   "license": "(MPL-2.0 OR Apache-2.0)",
+   "version": "3.5.2",
+   "kb": 34,
+   "host": "vendored",
+   "file": "vendor/dompurify/index.js",
+   "home": "https://github.com/cure53/DOMPurify",
+   "needs": "",
+   "author": "Dr.-Ing. Mario Heiderich, Cure53",
+   "source": "https://github.com/cure53/DOMPurify",
+   "basis": "licence file"
+  },
+  {
+   "id": "prismjs",
+   "name": "prismjs",
+   "kind": "text",
+   "use": "Code colouring",
+   "license": "MIT",
+   "version": "1.30.0",
+   "kb": 20,
+   "host": "vendored",
+   "file": "vendor/prismjs/index.js",
+   "home": "https://github.com/PrismJS/prism",
+   "needs": "",
+   "author": "Lea Verou",
+   "source": "https://github.com/PrismJS/prism",
+   "basis": "licence file"
+  },
+  {
+   "id": "pathfinding",
+   "name": "pathfinding",
+   "kind": "tools",
+   "use": "Path finding on grids",
+   "version": "0.4.18",
+   "host": "hold",
+   "home": "https://github.com/qiao/PathFinding.js",
+   "needs": "",
+   "author": "Xueqiao Xu",
+   "source": "https://github.com/qiao/PathFinding.js",
+   "license": "MIT",
+   "why": "It bundles the \"heap\" package, which declares a PSF licence only in an old-style field and ships no licence file with it.",
+   "clears": "Confirm heap's PSF note in its source repository and copy its text, or swap in a path finder without it."
+  },
+  {
+   "id": "easystarjs",
+   "name": "easystarjs",
+   "kind": "tools",
+   "use": "Path finding in the background",
+   "license": "MIT",
+   "version": "0.4.4",
+   "host": "hold",
+   "home": "http://www.easystarjs.com",
+   "needs": "",
+   "author": "Bryce Neal",
+   "source": "https://github.com/prettymuchbryce/easystarjs",
+   "why": "It bundles the \"heap\" package, which declares a PSF licence only in an old-style field and ships no licence file with it.",
+   "clears": "Confirm heap's PSF note in its source repository and copy its text, or swap in a path finder without it."
+  },
+  {
+   "id": "rbush",
+   "name": "rbush",
+   "kind": "tools",
+   "use": "Fast lookup of things by position",
+   "license": "MIT",
+   "version": "4.0.1",
+   "kb": 6,
+   "host": "vendored",
+   "file": "vendor/rbush/index.js",
+   "home": "https://github.com/mourner/rbush",
+   "needs": "",
+   "author": "Volodymyr Agafonkin",
+   "source": "https://github.com/mourner/rbush",
+   "basis": "licence file"
+  },
+  {
+   "id": "seedrandom",
+   "name": "seedrandom",
+   "kind": "tools",
+   "use": "Repeatable random numbers",
+   "license": "MIT",
+   "version": "3.0.5",
+   "kb": 8,
+   "host": "vendored",
+   "file": "vendor/seedrandom/index.js",
+   "home": "http://davidbau.com/archives/2010/01/30/random_seeds_coded_hints_and_quintillions.html",
+   "needs": "",
+   "author": "David Bau",
+   "source": "https://github.com/davidbau/seedrandom",
+   "basis": "declared"
+  },
+  {
+   "id": "fuse.js",
+   "name": "fuse.js",
+   "kind": "tools",
+   "use": "Forgiving search",
+   "license": "Apache-2.0",
+   "version": "7.5.0",
+   "kb": 26,
+   "host": "vendored",
+   "file": "vendor/fuse.js/index.js",
+   "home": "http://fusejs.io",
+   "needs": "",
+   "author": "Kiro Risk",
+   "source": "https://github.com/krisk/Fuse",
+   "basis": "licence file"
+  },
+  {
+   "id": "nipplejs",
+   "name": "nipplejs",
+   "kind": "controls",
+   "use": "On screen joystick",
+   "license": "MIT",
+   "version": "1.0.4",
+   "kb": 21,
+   "host": "vendored",
+   "file": "vendor/nipplejs/index.js",
+   "home": "https://yoannmoi.net/nipplejs/",
+   "needs": "",
+   "author": "Yoann Moinet",
+   "source": "https://github.com/yoannmoinet/nipplejs",
+   "basis": "declared"
+  },
+  {
+   "id": "tinykeys",
+   "name": "tinykeys",
+   "kind": "controls",
+   "use": "Keyboard shortcuts",
+   "license": "MIT",
+   "version": "4.0.1",
+   "kb": 2,
+   "host": "vendored",
+   "file": "vendor/tinykeys/index.js",
+   "home": "https://github.com/jamiebuilds/tinykeys",
+   "needs": "",
+   "author": "Jamie Kyle",
+   "source": "https://github.com/jamiebuilds/tinykeys",
+   "basis": "licence file"
+  },
+  {
+   "id": "zzfx",
+   "name": "zzfx",
+   "kind": "sound",
+   "use": "Game sound effects from a few numbers",
+   "license": "MIT",
+   "version": "1.4.0",
+   "kb": 2,
+   "host": "vendored",
+   "file": "vendor/zzfx/index.js",
+   "home": "https://github.com/KilledByAPixel/ZzFX#readme",
+   "needs": "",
+   "author": "Frank Force",
+   "source": "https://github.com/KilledByAPixel/ZzFX",
+   "basis": "licence file"
+  },
+  {
+   "id": "fast-average-color",
+   "name": "fast-average-color",
+   "kind": "tools",
+   "use": "Main colour of a picture",
+   "license": "MIT",
+   "version": "9.6.0",
+   "kb": 7,
+   "host": "vendored",
+   "file": "vendor/fast-average-color/index.js",
+   "home": "https://github.com/fast-average-color/fast-average-color",
+   "needs": "",
+   "author": "Denis Seleznev",
+   "source": "https://github.com/fast-average-color/fast-average-color",
+   "basis": "licence file"
+  },
+  {
+   "id": "colorthief",
+   "name": "colorthief",
+   "kind": "tools",
+   "use": "Palette from a picture",
+   "license": "MIT",
+   "version": "3.5.0",
+   "kb": 22,
+   "host": "vendored",
+   "file": "vendor/colorthief/index.js",
+   "home": "http://lokeshdhakar.com/projects/color-thief/",
+   "needs": "",
+   "author": "Lokesh Dhakar",
+   "source": "https://github.com/lokesh/color-thief",
+   "basis": "licence file"
+  },
+  {
+   "id": "gifenc",
+   "name": "gifenc",
+   "kind": "media",
+   "use": "Make GIFs in the browser",
+   "license": "MIT",
+   "version": "1.0.3",
+   "kb": 10,
+   "host": "vendored",
+   "file": "vendor/gifenc/index.js",
+   "home": "https://github.com/mattdesl/gifenc",
+   "needs": "",
+   "author": "Matt DesLauriers",
+   "source": "https://github.com/mattdesl/gifenc",
+   "basis": "licence file"
+  },
+  {
+   "id": "stats.js",
+   "name": "stats.js",
+   "kind": "tools",
+   "use": "Frame rate meter",
+   "license": "MIT",
+   "version": "0.17.0",
+   "kb": 3,
+   "host": "vendored",
+   "file": "vendor/stats.js/index.js",
+   "home": "https://github.com/mrdoob/stats.js",
+   "needs": "",
+   "author": "mrdoob",
+   "source": "https://github.com/mrdoob/stats.js",
+   "basis": "licence file"
+  },
+  {
+   "id": "hydra-synth",
+   "name": "hydra-synth",
+   "kind": "tools",
+   "use": "On hold",
+   "license": "AGPL",
+   "host": "hold",
+   "home": "https://github.com/hydra-synth/hydra-synth",
+   "why": "AGPL would require publishing the source of apps that use it.",
+   "clears": "Do not use unless that app is open source."
+  },
+  {
+   "id": "shepherdjs",
+   "name": "shepherd.js",
+   "kind": "tools",
+   "use": "On hold",
+   "license": "AGPL-3.0",
+   "host": "hold",
+   "home": "https://shepherdjs.dev",
+   "why": "AGPL, or a paid commercial licence.",
+   "clears": "Buy a licence. driver.js covers the same job."
+  },
+  {
+   "id": "introjs",
+   "name": "intro.js",
+   "kind": "tools",
+   "use": "On hold",
+   "license": "AGPL-3.0",
+   "host": "hold",
+   "home": "https://introjs.com",
+   "why": "AGPL, or a paid commercial licence.",
+   "clears": "Buy a licence. driver.js covers the same job."
+  },
+  {
+   "id": "peaksjs",
+   "name": "peaks.js",
+   "kind": "tools",
+   "use": "On hold",
+   "license": "LGPL-3.0",
+   "host": "hold",
+   "home": "https://github.com/bbc/peaks.js",
+   "why": "Copyleft.",
+   "clears": "Decide our LGPL rule. wavesurfer.js covers the same job."
+  },
+  {
+   "id": "apexcharts",
+   "name": "apexcharts",
+   "kind": "tools",
+   "use": "On hold",
+   "license": "Own licence",
+   "host": "hold",
+   "home": "https://apexcharts.com",
+   "why": "Its licence is a custom file that depends on company size.",
+   "clears": "Read it and record that we qualify."
+  },
+  {
+   "id": "elkjs",
+   "name": "elkjs",
+   "kind": "tools",
+   "use": "On hold",
+   "license": "EPL-2.0 OR GPL-3.0-or-later",
+   "host": "hold",
+   "home": "https://github.com/kieler/elkjs",
+   "why": "Neither choice is permissive.",
+   "clears": "Decide whether EPL is acceptable."
+  },
+  {
+   "id": "pmndrs-uikit",
+   "name": "@pmndrs/uikit",
+   "kind": "tools",
+   "use": "On hold",
+   "license": "See licence file",
+   "host": "hold",
+   "home": "https://github.com/pmndrs/uikit",
+   "why": "Licence not checked yet.",
+   "clears": "Read its licence file."
   }
  ]
 }

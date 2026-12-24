@@ -34,3 +34,11 @@ footer{color:#7b839b;padding-bottom:40px}
 .x-ramp{display:flex;width:90%;height:120px;border-radius:14px;overflow:hidden}.x-ramp i{flex:1}
 .x-sw-grid{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;width:92%}.x-sw-grid i{aspect-ratio:1;border-radius:6px}
 .stage .uplot canvas{position:absolute;left:0;top:0;width:100%;height:100%}.stage .u-wrap{position:relative}
+.x-slide{height:130px;border-radius:14px;display:flex;align-items:center;justify-content:center;font:900 34px Archivo,system-ui,sans-serif;color:#fff;background:linear-gradient(160deg,var(--c),#161a35)}
+.x-muuri{position:relative;width:216px;height:216px}.x-muuri>div{position:absolute;width:64px;height:64px;margin:4px}.x-muuri span{display:flex;width:100%;height:100%;align-items:center;justify-content:center;border-radius:12px;color:#08110f;font-weight:700;background:var(--c);cursor:grab}
+.x-split{display:flex;width:92%;height:150px}.x-split>div:not(.gutter){display:flex;align-items:center;justify-content:center;background:#1d2338;border-radius:10px}.x-split .gutter{background:#5EEAD4;border-radius:6px;cursor:col-resize;touch-action:none}
+.x-dlg[aria-hidden=true]{display:none}.x-dlg{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center}.x-dlg>[data-a11y-dialog-hide]{position:absolute;inset:0;background:#000b}.x-dlg>[role=document]{position:relative;background:#141821;border-radius:14px;padding:18px;max-width:260px}
+.x-trap{display:flex;gap:8px;padding:12px;border:2px dashed #2a3142;border-radius:12px}.x-trap.on{border-color:#5EEAD4}
+.x-in{width:220px}.x-cal input{display:none}.x-cal{transform:scale(.68);transform-origin:center}
+.x-md{font-size:12px;text-align:left;max-width:92%;overflow-wrap:anywhere}.x-md h3{font-size:15px}.x-code{text-align:left;font-size:13px;color:#E9EBF1}.x-code .keyword{color:#FF6B9D}.x-code .function{color:#5EEAD4}.x-code .operator,.x-code .punctuation{color:#FFB454}
+.x-chip{padding:6px 14px;border-radius:8px;color:#fff;font-weight:700}.x-row{display:flex;gap:6px}.x-row i{width:26px;height:26px;border-radius:7px}.x-tour{color:#10131a}

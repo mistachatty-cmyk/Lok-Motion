@@ -176,3 +176,5 @@ Entries marked **VERIFY** have unconfirmed license terms. Confirm before client 
 ## Use the Shelf from an AI or the terminal
 
 `node scripts/shelf-mcp.mjs "text reveal"` searches it. Run with no words it is an MCP server (`find_library`). `python3 scripts/check-shelf.py` tests every card at phone size. `python3 scripts/credits.py` rebuilds CREDITS.md.
+
+**Copy rule:** only libraries with a clear written permission are copied in. The rest wait in [HOLD.md](HOLD.md). Run `python3 scripts/license-gate.py`.
