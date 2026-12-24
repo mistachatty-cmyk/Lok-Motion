@@ -1,4 +1,7 @@
 import { EXAMPLES } from './examples.js';
+import { MORE } from './more.js';
+import { RECIPES } from './recipes.js';
+Object.assign(EXAMPLES, MORE);
 const base = new URL('../', import.meta.url);
 const { items } = await (await fetch(new URL('shelf/registry.json', base))).json();
 const KINDS = { all: 'All', text: 'Text', motion: 'Motion', shaders: 'Backgrounds and shaders', '3d': '3D and depth', drawing: 'Drawing', data: 'Data', controls: 'Controls', particles: 'Particles and physics', sound: 'Sound', media: 'Media and share', tools: 'Colour and tools' };
@@ -11,9 +14,11 @@ async function start(stage, item) {
   if (running.has(stage)) return;
   const offs = []; running.set(stage, offs);
   try {
-    const mod = await import(new URL(item.file, base));
+    const need = item.libs ? item.libs.map((id) => items.find((i) => i.id === id).file) : [item.file];
+    const mods = await Promise.all(need.map((f) => import(new URL(f, base))));
     if (running.get(stage) !== offs) return;
-    await EXAMPLES[item.id](stage, mod, (f) => offs.push(f));
+    const off = (f) => offs.push(f);
+    if (item.libs) await item.run(stage, mods, off); else await EXAMPLES[item.id](stage, mods[0], off);
     if (running.get(stage) !== offs) offs.forEach((f) => f()); else stage.dataset.state = 'ok';
   } catch (e) { console.error(item.id, e); stage.dataset.state = 'error'; stage.textContent = 'This example could not run on this device.'; }
 }
@@ -36,6 +41,15 @@ function paint() {
     if (!EXAMPLES[i.id]) stage.textContent = 'Stored here. Example still to make.';
     else if (still) { stage.innerHTML = '<button type="button">Play example</button>'; stage.firstChild.onclick = () => { stage.replaceChildren(); start(stage, i); }; }
     else watch.observe(stage);
+  }
+  const mix = RECIPES.filter((r) => kind === 'all' && `${r.name} ${r.how} ${r.libs.join(' ')}`.toLowerCase().includes(q));
+  $('#recipes').hidden = !mix.length;
+  const rg = $('#recipe-grid'); rg.replaceChildren();
+  for (const r of mix) {
+    const card = document.createElement('article');
+    card.innerHTML = `<div class="stage"></div><div class="meta"><h3>${r.name}</h3></div><p>${r.how}</p><p class="by">Uses ${r.libs.map((id) => `<a href="vendor/${id}/LICENSE" target="_blank">${id}</a>`).join(', ')}</p>`;
+    const stage = card.querySelector('.stage'); stage.item = r; rg.append(card);
+    if (still) { stage.innerHTML = '<button type="button">Play example</button>'; stage.firstChild.onclick = () => { stage.replaceChildren(); start(stage, r); }; } else watch.observe(stage);
   }
   const links = show.filter((x) => x.host === 'link');
   $('#linked').hidden = !links.length;

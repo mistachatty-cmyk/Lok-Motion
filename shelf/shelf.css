@@ -6,7 +6,7 @@ input{width:100%;background:#141821;border:1px solid #2a3142;border-radius:10px;
 nav{display:flex;gap:8px;overflow-x:auto;padding:10px 0}
 button{font:inherit;color:#c9cede;background:#141821;border:1px solid #2a3142;border-radius:999px;padding:7px 13px;white-space:nowrap;cursor:pointer;transition:transform .12s,border-color .15s}
 button:hover,button:focus-visible{border-color:#5EEAD4}button:active{transform:scale(.95)}button[aria-pressed=true]{background:#5EEAD4;color:#08110f;border-color:#5EEAD4}
-main{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+#recipes{padding-bottom:4px}main,#recipe-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
 article{background:#10131a;border:1px solid #222838;border-radius:16px;padding:10px;min-width:0}
 .stage{height:230px;border-radius:11px;background:radial-gradient(120% 100% at 50% 0,#1a1f33,#080a12);overflow:hidden;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;position:relative;color:#7b839b;text-align:center}
 .meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}h3{margin:0;font-size:14px;overflow-wrap:anywhere}
@@ -33,3 +33,4 @@ footer{color:#7b839b;padding-bottom:40px}
 .x-qr{background:#fff;border-radius:14px;padding:6px;line-height:0}.x-shot{position:absolute;right:8px;bottom:8px;width:90px;border:2px solid #fff;border-radius:8px;transform:rotate(5deg)}
 .x-ramp{display:flex;width:90%;height:120px;border-radius:14px;overflow:hidden}.x-ramp i{flex:1}
 .x-sw-grid{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;width:92%}.x-sw-grid i{aspect-ratio:1;border-radius:6px}
+.stage .uplot canvas{position:absolute;left:0;top:0;width:100%;height:100%}.stage .u-wrap{position:relative}

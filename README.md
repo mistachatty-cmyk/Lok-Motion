@@ -172,3 +172,7 @@ Entries marked **VERIFY** have unconfirmed license terms. Confirm before client 
 - `shelf/registry.json`: the machine-readable list (name, kind, use, licence, version, file, what it still needs). Tools and other AIs should read this first.
 - `shelf/examples.js`: one short example per library, keyed by its registry `id`.
 - To add a library: check the licence allows redistribution, put the build and its licences in `vendor/<id>/`, add a registry record, an example and a `PROVENANCE.md` row.
+
+## Use the Shelf from an AI or the terminal
+
+`node scripts/shelf-mcp.mjs "text reveal"` searches it. Run with no words it is an MCP server (`find_library`). `python3 scripts/check-shelf.py` tests every card at phone size. `python3 scripts/credits.py` rebuilds CREDITS.md.

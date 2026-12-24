@@ -1,6 +1,6 @@
 # Credits
 
-The Shelf runs other people's work. Thank you to every author below. Full licence texts are in each `vendor/` folder.
+The Shelf runs other people's work. Thank you to every author below. Licence texts are in each `vendor/` folder.
 
 | Library | By | Licence | Source |
 |---|---|---|---|
@@ -60,6 +60,33 @@ The Shelf runs other people's work. Thank you to every author below. Full licenc
 | workbox-window | Google's Web DevRel Team and Google's Aurora Team | MIT | https://github.com/googlechrome/workbox |
 | culori | Dan Burzo | MIT | https://github.com/Evercoder/culori |
 | chroma-js | Gregor Aisch | (BSD-3-Clause AND Apache-2.0) | https://github.com/gka/chroma.js |
+| @tsparticles/slim | Matteo Bruni | MIT | https://github.com/tsparticles/tsparticles |
+| planck | Ali Shakiba | MIT | https://github.com/piqnt/planck.js |
+| cannon-es | Stefan Hedman | MIT | https://github.com/pmndrs/cannon-es |
+| @use-gesture/vanilla | Paul Henschel | MIT | https://github.com/pmndrs/use-gesture |
+| opentype.js | Frederik De Bleser | MIT | https://github.com/opentypejs/opentype.js |
+| @chenglou/pretext | the @chenglou/pretext authors | MIT | https://github.com/chenglou/pretext |
+| tweakpane | cocopon | MIT | https://github.com/cocopon/tweakpane |
+| lil-gui | George Michael Brower | MIT | https://github.com/georgealways/lil-gui |
+| uplot | Leon Sorokin | MIT | https://github.com/leeoniya/uPlot |
+| vivus | maxwellito | MIT | https://github.com/maxwellito/vivus |
+| lottie-web | the lottie-web authors | MIT | https://github.com/airbnb/lottie-web |
+| @zumer/snapdom | Juan Martin Muda | MIT | https://github.com/zumerlab/snapdom |
+| @svgdotjs/svg.js | Wout Fierens | MIT | https://github.com/svgdotjs/svg.js |
+| meyda | the meyda authors | MIT | https://github.com/meyda/meyda |
+| @tonejs/midi | Yotam Mann | MIT | https://github.com/Tonejs/Midi |
+| delaunator | Vladimir Agafonkin | ISC | https://github.com/mapbox/delaunator |
+| bezier-js | Pomax | MIT | https://github.com/Pomax/bezierjs |
+| gl-matrix | Brandon Jones | MIT | https://github.com/toji/gl-matrix |
+| detect-collisions | Jacek Pietal | MIT | https://github.com/jackie-aniki/detect-collisions-became-check2d |
+| kaplay | the kaplay authors | MIT | https://github.com/kaplayjs/kaplay |
+| littlejsengine | Frank Force | MIT | https://github.com/KilledByAPixel/LittleJS |
+| number-flow | Maxwell Barvian | MIT | https://github.com/barvian/number-flow |
+| three.quarks | Alchemist0823 | MIT | https://github.com/Alchemist0823/three.quarks |
+| troika-three-text | Jason Johnston | MIT | https://github.com/protectwise/troika |
+| earcut | Volodymyr Agafonkin | ISC | https://github.com/mapbox/earcut |
+| pts | William Ngan | Apache-2.0 | https://github.com/williamngan/pts |
+| yoga-layout | Meta Open Source | MIT | https://github.com/facebook/yoga |
 
 ## Linked, not copied
 

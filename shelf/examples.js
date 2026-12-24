@@ -1,15 +1,15 @@
 /* Lok Motion shelf examples. One record per library id in registry.json.
  * run(box, L, off): box is the empty stage, L the vendored module, off(fn) registers teardown.
  * Original code, MIT, Lok Services. */
-const W = (b) => b.clientWidth || 320, H = (b) => b.clientHeight || 220;
+export const W = (b) => b.clientWidth || 320, H = (b) => b.clientHeight || 220;
 const DPR = Math.min(2, window.devicePixelRatio || 1);
-const C = ['#5EEAD4', '#FF6B9D', '#FFB454', '#8B7CFF', '#54C7FF'];
+export const C = ['#5EEAD4', '#FF6B9D', '#FFB454', '#8B7CFF', '#54C7FF'];
 const word = 'LOK MOTION';
-const add = (b, html) => { b.insertAdjacentHTML('beforeend', html); return b.lastElementChild; };
-const canvas = (b) => { const c = document.createElement('canvas'); c.width = W(b) * DPR; c.height = H(b) * DPR; c.style.cssText = 'width:100%;height:100%;display:block'; b.append(c); const x = c.getContext('2d'); x.scale(DPR, DPR); return [c, x]; };
-const loop = (off, fn) => { let id; const f = (t) => { fn(t / 1000); id = requestAnimationFrame(f); }; id = requestAnimationFrame(f); off(() => cancelAnimationFrame(id)); };
-const every = (off, ms, fn) => { fn(); const id = setInterval(fn, ms); off(() => clearInterval(id)); };
-const big = (b, text = word) => add(b, `<div class="x-word">${text}</div>`);
+export const add = (b, html) => { b.insertAdjacentHTML('beforeend', html); return b.lastElementChild; };
+export const canvas = (b) => { const c = document.createElement('canvas'); c.width = W(b) * DPR; c.height = H(b) * DPR; c.style.cssText = 'width:100%;height:100%;display:block'; b.append(c); const x = c.getContext('2d'); x.scale(DPR, DPR); return [c, x]; };
+export const loop = (off, fn) => { let id; const f = (t) => { fn(t / 1000); id = requestAnimationFrame(f); }; id = requestAnimationFrame(f); off(() => cancelAnimationFrame(id)); };
+export const every = (off, ms, fn) => { fn(); const id = setInterval(fn, ms); off(() => clearInterval(id)); };
+export const big = (b, text = word) => add(b, `<div class="x-word">${text}</div>`);
 const letters = (b) => add(b, `<div class="x-word">${[...word].map((c) => `<i>${c === ' ' ? '&nbsp;' : c}</i>`).join('')}</div>`);
 
 export const EXAMPLES = {

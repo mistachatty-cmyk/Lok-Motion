@@ -2770,7 +2770,7 @@ export const LIB = [...CSS_LIB, ...ENGINE_LIB, ...ARCHIVE_LIB];
    ══════════════════════════════════════════════════════════ */
 export const LIBS = [
  {n:'Anime.js',eng:'anime',lic:'MIT',ok:1,pkg:'animejs',
-  cdn:'https://cdn.jsdelivr.net/npm/animejs@4/+esm',u:'https://animejs.com',
+  cdn:'https://cdn.jsdelivr.net/npm/animejs@4.5.0/+esm',u:'https://animejs.com',
   d:'~12KB timelines, SVG, stagger with grid and from-center origins. Framework-agnostic. Lok default for CDN fallback builds.',
   fam:[['Core',[['animate','https://animejs.com/documentation/animation'],
    ['Timeline','https://animejs.com/documentation/timeline'],
@@ -2784,7 +2784,7 @@ export const LIBS = [
    ['WAAPI adapter','https://animejs.com/documentation/web-animation-api']]]]},
 
  {n:'GSAP',eng:'gsap',lic:'VERIFY',pkg:'gsap',
-  cdn:'https://cdn.jsdelivr.net/npm/gsap@3/+esm',u:'https://gsap.com/docs/v3/',
+  cdn:'https://cdn.jsdelivr.net/npm/gsap@3.15.1/+esm',u:'https://gsap.com/docs/v3/',
   d:'The only engine that truly pins on scroll. Timelines, ScrollTrigger, Flip, SplitText. Heavier and non-treeshaking — earn it with 3+ features.',
   fam:[['Core',[['gsap.to / from','https://gsap.com/docs/v3/GSAP/gsap.to()'],
    ['Timeline','https://gsap.com/docs/v3/GSAP/Timeline'],
@@ -2803,7 +2803,7 @@ export const LIBS = [
    ['Text','https://gsap.com/docs/v3/Plugins/TextPlugin']]]]},
 
  {n:'Motion',eng:'motion',lic:'MIT',ok:1,pkg:'motion',
-  cdn:'https://cdn.jsdelivr.net/npm/motion@12/+esm',u:'https://motion.dev/docs',
+  cdn:'https://cdn.jsdelivr.net/npm/motion@12.43.0/+esm',u:'https://motion.dev/docs',
   d:'~12KB springs, layout animations and gestures. First-class React, works in vanilla and Vue. Lok default for React work.',
   fam:[['Animation',[['animate','https://motion.dev/docs/animate'],
    ['stagger','https://motion.dev/docs/stagger'],
@@ -2820,7 +2820,7 @@ export const LIBS = [
    ['useAnimate','https://motion.dev/docs/react-use-animate']]]]},
 
  {n:'Three.js',eng:'three',lic:'MIT',ok:1,pkg:'three',
-  cdn:'https://cdn.jsdelivr.net/npm/three@0.160/+esm',u:'https://threejs.org/docs/',
+  cdn:'https://cdn.jsdelivr.net/npm/three@0.160.1/+esm',u:'https://threejs.org/docs/',
   d:'WebGL, shaders and 3D. The open answer to Spline-style scenes — you own the scene graph instead of renting a runtime.',
   fam:[['Core',[['Scene','https://threejs.org/docs/#api/en/scenes/Scene'],
    ['PerspectiveCamera','https://threejs.org/docs/#api/en/cameras/PerspectiveCamera'],
@@ -2840,7 +2840,7 @@ export const LIBS = [
    ['Examples','https://threejs.org/examples/']]]]},
 
  {n:'Matter.js',eng:'matter',lic:'MIT',ok:1,pkg:'matter-js',
-  cdn:'https://cdn.jsdelivr.net/npm/matter-js@0.20/+esm',u:'https://brm.io/matter-js/docs/',
+  cdn:'https://cdn.jsdelivr.net/npm/matter-js@0.20.0/+esm',u:'https://brm.io/matter-js/docs/',
   d:'2D rigid-body physics. Gravity, collisions, constraints. The fastest route to motion that feels physical rather than tweened.',
   fam:[['Core',[['Engine','https://brm.io/matter-js/docs/classes/Engine.html'],
    ['Render','https://brm.io/matter-js/docs/classes/Render.html'],
