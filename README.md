@@ -164,3 +164,11 @@ redistributed here, and remain the property of their authors under their own lic
 Catalogued components are indexed by name and link only.
 
 Entries marked **VERIFY** have unconfirmed license terms. Confirm before client work.
+
+## The Shelf
+
+`shelf.html` runs the design libraries kept in `vendor/`, sorted by kind of content. No CDN, no build.
+
+- `shelf/registry.json`: the machine-readable list (name, kind, use, licence, version, file, what it still needs). Tools and other AIs should read this first.
+- `shelf/examples.js`: one short example per library, keyed by its registry `id`.
+- To add a library: check the licence allows redistribution, put the build and its licences in `vendor/<id>/`, add a registry record, an example and a `PROVENANCE.md` row.

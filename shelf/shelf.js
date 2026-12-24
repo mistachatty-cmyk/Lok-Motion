@@ -1,0 +1,47 @@
+import { EXAMPLES } from './examples.js';
+const base = new URL('../', import.meta.url);
+const { items } = await (await fetch(new URL('shelf/registry.json', base))).json();
+const KINDS = { all: 'All', text: 'Text', motion: 'Motion', shaders: 'Backgrounds and shaders', '3d': '3D and depth', drawing: 'Drawing', data: 'Data', controls: 'Controls', particles: 'Particles and physics', sound: 'Sound', media: 'Media and share', tools: 'Colour and tools' };
+const $ = (s) => document.querySelector(s);
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const running = new Map();
+const stop = (stage) => { running.get(stage)?.forEach((f) => { try { f(); } catch (e) { console.warn(e); } }); running.delete(stage); stage.replaceChildren(); stage.removeAttribute('style'); };
+
+async function start(stage, item) {
+  if (running.has(stage)) return;
+  const offs = []; running.set(stage, offs);
+  try {
+    const mod = await import(new URL(item.file, base));
+    if (running.get(stage) !== offs) return;
+    await EXAMPLES[item.id](stage, mod, (f) => offs.push(f));
+    if (running.get(stage) !== offs) offs.forEach((f) => f()); else stage.dataset.state = 'ok';
+  } catch (e) { console.error(item.id, e); stage.dataset.state = 'error'; stage.textContent = 'This example could not run on this device.'; }
+}
+
+const watch = new IntersectionObserver((list) => list.forEach((e) => (e.isIntersecting ? start(e.target, e.target.item) : stop(e.target))), { rootMargin: '120px' });
+let kind = 'all';
+
+function paint() {
+  const q = $('#q').value.trim().toLowerCase();
+  const show = items.filter((i) => (kind === 'all' || i.kind === kind) && `${i.name} ${i.use}`.toLowerCase().includes(q));
+  watch.disconnect(); [...running.keys()].forEach(stop);
+  const grid = $('#grid'); grid.replaceChildren();
+  for (const i of show.filter((x) => x.host === 'vendored').sort((a, b) => !!EXAMPLES[b.id] - !!EXAMPLES[a.id])) {
+    const card = document.createElement('article');
+    const code = `import * as lib from './vendor/${i.id}/index.js';`;
+    card.innerHTML = `<div class="stage"></div><div class="meta"><h3>${i.name}</h3><span class="lic">${i.license}</span></div><p>${i.use}. ${i.kb} KB, version ${i.version.replace(/^v/, '')}${i.needs ? `. ${i.needs[0].toUpperCase() + i.needs.slice(1)}` : ''}.</p><div class="row"><button type="button">Copy import</button><a href="vendor/${i.id}/LICENSE" target="_blank">Licence</a>${i.home ? `<a href="${i.home}" target="_blank" rel="noopener">Docs</a>` : ''}</div>`;
+    const stage = card.querySelector('.stage'); stage.item = i;
+    card.querySelector('button').onclick = (e) => navigator.clipboard.writeText(code).then(() => { e.target.textContent = 'Copied'; setTimeout(() => (e.target.textContent = 'Copy import'), 1200); });
+    grid.append(card);
+    if (!EXAMPLES[i.id]) stage.textContent = 'Stored here. Example still to make.';
+    else if (still) { stage.innerHTML = '<button type="button">Play example</button>'; stage.firstChild.onclick = () => { stage.replaceChildren(); start(stage, i); }; }
+    else watch.observe(stage);
+  }
+  const links = show.filter((x) => x.host === 'link');
+  $('#linked').hidden = !links.length;
+  $('#links').innerHTML = links.map((i) => `<li><a href="${i.home}" target="_blank" rel="noopener">${i.name}</a> <span class="lic">${i.license}</span><br>${i.use}. ${i.why}.</li>`).join('');
+}
+$('#kinds').innerHTML = Object.entries(KINDS).map(([k, l]) => `<button type="button" data-k="${k}" aria-pressed="${k === kind}">${l}</button>`).join('');
+$('#kinds').onclick = (e) => { if (!e.target.dataset.k) return; kind = e.target.dataset.k; document.querySelectorAll('#kinds button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.k === kind)); paint(); };
+$('#q').oninput = paint;
+paint();

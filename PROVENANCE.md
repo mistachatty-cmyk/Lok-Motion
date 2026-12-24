@@ -76,3 +76,94 @@ Archivo and JetBrains Mono, served by Google Fonts. Both are SIL Open Font Licen
 When a component joins `LIB`, add a row here recording: origin (original / adapted),
 the engine it depends on, and — if adapted from anything — what was changed and the
 upstream license. No exceptions.
+
+---
+
+## The Shelf: vendored libraries (added 2026-12-24)
+
+56 third-party libraries are copied into `vendor/`, built from the npm package at the version shown (bundled and minified, not edited).
+Each folder keeps its `LICENSE`, plus `THIRD_PARTY.txt` where other packages are bundled inside. They are **not** Lok code.
+This replaces the earlier no-vendoring rule for permissively licensed libraries only. GPL, LGPL, custom and non-commercial licences stay linked.
+
+| Library | Version | Licence |
+|---|---|---|
+| split-type | 0.3.4 | ISC |
+| splitting | 1.1.0 | MIT |
+| countup.js | 2.10.1 | MIT |
+| rough-notation | 0.5.1 | MIT |
+| motion | 15.0.3 | MIT |
+| animejs | 5.1.0 | MIT |
+| popmotion | 11.0.5 | MIT |
+| flubber | 0.4.2 | MIT |
+| @formkit/auto-animate | 0.11.0 | MIT |
+| lenis | 1.3.32 | MIT |
+| @barba/core | 2.10.3 | MIT |
+| @paper-design/shaders | 0.0.84 | Apache-2.0 |
+| ogl | 1.0.11 | Unlicense |
+| vgpu | 0.7.1 | MIT |
+| typegpu | 0.12.12 | MIT |
+| regl | 2.1.1 | MIT |
+| twgl.js | 7.0.6 | MIT |
+| curtainsjs | 8.1.6 | MIT |
+| postprocessing | 6.39.6 | Zlib |
+| three | 0.188.0 | MIT |
+| zdog | 1.1.3 | MIT |
+| @google/model-viewer | 4.4.0 | Apache-2.0 |
+| atropos | 2.0.2 | MIT |
+| vanilla-tilt | 1.8.1 | MIT |
+| roughjs | 4.6.6 | MIT |
+| perfect-freehand | 1.2.3 | MIT |
+| paper | 0.17.0 | MIT |
+| two.js | v0.8.26 | MIT |
+| konva | 10.14.0 | MIT |
+| fabric | 7.4.0 | MIT |
+| pixi.js | 8.24.0 | MIT |
+| hanzi-writer | 3.7.3 | MIT |
+| d3 | 7.9.2 | ISC |
+| chart.js | 4.6.4 | MIT |
+| @antv/g2 | 5.4.9 | MIT |
+| embla-carousel | 8.6.0 | MIT |
+| swiper | 14.5.0 | MIT |
+| sortablejs | 1.15.7 | MIT |
+| nouislider | 15.8.1 | MIT |
+| @floating-ui/dom | 1.8.1 | MIT |
+| canvas-confetti | 1.9.4 | ISC |
+| matter-js | 0.20.0 | MIT |
+| @tsparticles/engine | 4.6.0 | MIT |
+| simplex-noise | 4.0.3 | MIT |
+| tone | 15.1.22 | MIT |
+| howler | 2.2.4 | MIT |
+| wavesurfer.js | 8.1.6 | BSD-3-Clause |
+| html-to-image | 2.3.3 | MIT |
+| qr-code-styling | 1.9.2 | MIT |
+| @lottiefiles/dotlottie-web | 0.85.0 | MIT |
+| @rive-app/canvas | 2.61.0 | MIT |
+| @theatre/core | 0.7.2 | Apache-2.0 |
+| @mediapipe/tasks-vision | 1.5.0 | Apache-2.0 |
+| workbox-window | 7.4.1 | MIT |
+| culori | 4.0.2 | MIT |
+| chroma-js | 3.3.0 | (BSD-3-Clause AND Apache-2.0) |
+
+### Linked only (19)
+
+| Library | Licence | Why |
+|---|---|---|
+| [GSAP](https://gsap.com) | GSAP standard no-charge licence | Free to use, but not an open licence: loaded from its CDN, not copied here |
+| [React Bits](https://github.com/DavidHDev/react-bits) | MIT with Commons Clause | Commons Clause bars selling the components, and they are React source |
+| [Magic UI](https://magicui.design) | Open source, confirm in repo | React source, not yet pulled |
+| [Aceternity UI](https://ui.aceternity.com) | Free parts only; Pro is paid | Terms do not allow republishing |
+| [Motion Primitives](https://motion-primitives.com) | Open source, confirm in repo | React source, not yet pulled |
+| [Cult UI](https://www.cult-ui.com) | Open source, confirm in repo | React source, not yet pulled |
+| [Animata](https://animata.design) | Open source, confirm in repo | React source, not yet pulled |
+| [Kibo UI](https://www.kibo-ui.com) | MIT | React source, not yet pulled |
+| [21st.dev](https://21st.dev) | Differs per component | Check each component before copying |
+| [react-three-fiber and drei](https://github.com/pmndrs/react-three-fiber) | MIT | Needs React |
+| [Radix primitives](https://github.com/radix-ui/primitives) | MIT | Needs React |
+| [Excalidraw](https://github.com/excalidraw/excalidraw) | MIT | A whole React app |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | MIT | A build tool, not a page script |
+| [WebGL Fluid Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) | MIT | GitHub only, not yet pulled |
+| [LYGIA](https://github.com/patriciogonzalezvivo/lygia) | Prosperity / Patron | Licence limits reuse |
+| [tldraw](https://github.com/tldraw/tldraw) | Own licence | Licence needs a key in production |
+| [p5.js](https://p5js.org) | LGPL-2.1 | Copyleft: use from CDN |
+| [ScrollReveal](https://github.com/jlmakes/scrollreveal) | GPL-3.0 | Copyleft, or buy a licence |
+| [Typed.js](https://github.com/mattboldt/typed.js) | GPL-3.0 | Copyleft |
