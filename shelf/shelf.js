@@ -29,7 +29,7 @@ function paint() {
   for (const i of show.filter((x) => x.host === 'vendored').sort((a, b) => !!EXAMPLES[b.id] - !!EXAMPLES[a.id])) {
     const card = document.createElement('article');
     const code = `import * as lib from './vendor/${i.id}/index.js';`;
-    card.innerHTML = `<div class="stage"></div><div class="meta"><h3>${i.name}</h3><span class="lic">${i.license}</span></div><p>${i.use}. ${i.kb} KB, version ${i.version.replace(/^v/, '')}${i.needs ? `. ${i.needs[0].toUpperCase() + i.needs.slice(1)}` : ''}.</p><div class="row"><button type="button">Copy import</button><a href="vendor/${i.id}/LICENSE" target="_blank">Licence</a>${i.home ? `<a href="${i.home}" target="_blank" rel="noopener">Docs</a>` : ''}</div>`;
+    card.innerHTML = `<div class="stage"></div><div class="meta"><h3>${i.name}</h3><span class="lic">${i.license}</span></div><p class="by">By ${i.author}</p><p>${i.use}. ${i.kb} KB, version ${i.version.replace(/^v/, '')}${i.needs ? `. ${i.needs[0].toUpperCase() + i.needs.slice(1)}` : ''}.</p><div class="row"><button type="button">Copy import</button><a href="vendor/${i.id}/LICENSE" target="_blank">Licence</a>${i.home ? `<a href="${i.home}" target="_blank" rel="noopener">Docs</a>` : ''}</div>`;
     const stage = card.querySelector('.stage'); stage.item = i;
     card.querySelector('button').onclick = (e) => navigator.clipboard.writeText(code).then(() => { e.target.textContent = 'Copied'; setTimeout(() => (e.target.textContent = 'Copy import'), 1200); });
     grid.append(card);

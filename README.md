@@ -93,7 +93,7 @@ Respects `prefers-reduced-motion`. Programmatic API: `play()` `pause()` `next()`
 | **Demos** | 130 original components written for Lok | Ours, MIT, the sellable asset |
 | **Catalog** | 162 third-party components indexed by name + deep link | Full discoverability without rehosting a byte |
 
-**We do not mirror third-party component source.** Not for Magic UI, React Bits, Kokonut,
+**The catalog does not mirror third-party component source.** (The Shelf, below, does copy permissively licensed libraries, with their licences.) Not for Magic UI, React Bits, Kokonut,
 or anyone else — that's a licensing problem, and it rots within a quarter as React and
 Tailwind versions move. The catalog indexes and links instead, which is also how it can
 grow to fifty libraries without adding maintenance.
